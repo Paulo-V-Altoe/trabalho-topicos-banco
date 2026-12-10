@@ -39,6 +39,8 @@ O trabalho pesado é feito no DuckDB, sobre Parquet; o PostgreSQL recebe só o r
 
 Constelação de fatos: 8 fatos agregadas que compartilham 9 dimensões, num total de 41.457.833 linhas. Os scripts estão em [dw/ddl](dw/ddl).
 
+![Modelo dimensional do Data Warehouse](docs/modelo_dimensional.png)
+
 | Dimensão | Linhas | Hierarquia / atributos |
 |---|---:|---|
 | `dim_tempo` | 120 | ano > semestre > trimestre > mês; índice IPCA; metodologia do CAGED; flags de reforma e pandemia |
