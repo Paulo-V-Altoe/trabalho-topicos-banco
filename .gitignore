@@ -1,0 +1,31 @@
+# Dados brutos e intermediários (grandes demais para o GitHub)
+data/raw/*
+!data/raw/.gitkeep
+data/staging/*
+!data/staging/.gitkeep
+*.7z
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Configuração local (caminhos e senha do PostgreSQL)
+etl/config/local.env
+
+# Logs de execução
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema e editores
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
+
+# Power BI: o .pbix com dados passa de 100 MB (limite do GitHub); versionamos o modelo .pbit
+*.pbix

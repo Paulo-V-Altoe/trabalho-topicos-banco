@@ -1,0 +1,6 @@
+duckdb>=1.1
+pandas>=2.2
+pyarrow>=17
+py7zr>=0.22
+psycopg2-binary>=2.9
+openpyxl>=3.1

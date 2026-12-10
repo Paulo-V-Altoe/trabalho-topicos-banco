@@ -1,0 +1,2779 @@
+cbo,ocupacao,cbo_familia,cbo_subgrupo_principal,cbo_grande_grupo
+010105,Oficial General da Aeronautica,0101,01,0
+010110,Oficial General do Exercito,0101,01,0
+010115,Oficial General da Marinha,0101,01,0
+010205,Oficial da Aeronautica,0102,01,0
+010210,Oficial do Exercito,0102,01,0
+010215,Oficial da Marinha,0102,01,0
+010305,Praca da Aeronautica,0103,01,0
+010310,Praca do Exercito,0103,01,0
+010315,Praca da Marinha,0103,01,0
+020105,Coronel da Policia Militar,0201,02,0
+020110,Tenente-Coronel da Policia Militar,0201,02,0
+020115,Major da Policia Militar,0201,02,0
+020205,Capitao da Policia Militar,0202,02,0
+020305,Primeiro Tenente de Policia Militar,0203,02,0
+020310,Segundo Tenente de Policia Militar,0203,02,0
+021105,Subtenente da Policia Militar,0211,02,0
+021110,Sargento da Policia Militar,0211,02,0
+021205,Cabo da Policia Militar,0212,02,0
+021210,Soldado da Policia Militar,0212,02,0
+030105,Coronel Bombeiro Militar,0301,03,0
+030110,Major Bombeiro Militar,0301,03,0
+030115,Tenente-Coronel Bombeiro Militar,0301,03,0
+030205,Capitao Bombeiro Militar,0302,03,0
+030305,Tenente do Corpo de Bombeiros Militar,0303,03,0
+031105,Subtenente Bombeiro Militar,0311,03,0
+031110,Sargento Bombeiro Militar,0311,03,0
+031205,Cabo Bombeiro Militar,0312,03,0
+031210,Soldado Bombeiro Militar,0312,03,0
+111105,Senador,1111,11,1
+111110,Deputado Federal,1111,11,1
+111115,Deputado Estadual e Distrital,1111,11,1
+111120,Vereador,1111,11,1
+111205,Presidente da Republica,1112,11,1
+111210,Vice-Presidente da Republica,1112,11,1
+111215,Ministro de Estado,1112,11,1
+111220,Secretario - Executivo,1112,11,1
+111225,Membro Superior do Poder Executivo,1112,11,1
+111230,Governador de Estado,1112,11,1
+111235,Governador do Distrito Federal,1112,11,1
+111240,Vice-Governador de Estado,1112,11,1
+111245,Vice-Governador do Distrito Federal,1112,11,1
+111250,Prefeito,1112,11,1
+111255,Vice-Prefeito,1112,11,1
+111305,Ministro do Supremo Tribunal Federal,1113,11,1
+111310,Ministro do Superior Tribunal de Justica,1113,11,1
+111315,Ministro do  Superior Tribunal Militar,1113,11,1
+111320,Ministro do  Superior Tribunal do Trabalho,1113,11,1
+111325,Juiz de Direito,1113,11,1
+111330,Juiz Federal,1113,11,1
+111335,Juiz Auditor Federal - Justica Militar,1113,11,1
+111340,Juiz Auditor Estadual - Justica Militar,1113,11,1
+111345,Juiz do Trabalho,1113,11,1
+111405,Dirigente do Servico Publico Federal,1114,11,1
+111410,Dirigente do Servico Publico Estadual e Distrital,1114,11,1
+111415,Dirigente do Servico Publico Municipal,1114,11,1
+111505,Especialista de Políticas Públicas e Gestão Governamental - Eppgg,1115,11,1
+111510,Analista de Planejamento e Orçamento - Apo,1115,11,1
+113005,Cacique,1130,11,1
+113010,Lider de Comunidade Caicara,1130,11,1
+113015,Membro de Lideranca Quilombola,1130,11,1
+114105,Dirigente de Partido Politico,1141,11,1
+114205,Dirigentes de Entidades de Trabalhadores,1142,11,1
+114210,Dirigentes de Entidades Patronais,1142,11,1
+114305,Dirigente e Administrador de Organizacao Religiosa,1143,11,1
+114405,Dirigente e Administrador de Organizacao da Sociedade Civil sem Fins Lucrativos,1144,11,1
+121005,Diretor de Planejamento Estrategico,1210,12,1
+121010,Diretor Geral de Empresa e Organizacoes (Exceto de Interesse Publico),1210,12,1
+122105,Diretor de Producao e Operacoes em Empresa Agropecuaria,1221,12,1
+122110,Diretor de Producao e Operacoes em Empresa Aquicola,1221,12,1
+122115,Diretor de Producao e Operacoes em Empresa Florestal,1221,12,1
+122120,Diretor de Producao e Operacoes em Empresa Pesqueira,1221,12,1
+122205,"Diretor de Producao e Operacoes da Industria de Transformacao, Extracao Mineral e Utilidades",1222,12,1
+122305,Diretor de Operacoes de Obras Publica e Civil,1223,12,1
+122405,Diretor de Operacoes Comerciais (Comercio Atacadista e Varejista),1224,12,1
+122505,Diretor de  Producao e Operacoes de Alimentacao,1225,12,1
+122510,Diretor de  Producao e Operacoes de Hotel,1225,12,1
+122515,Diretor de  Producao e Operacoes de Turismo,1225,12,1
+122520,Turismologo,1225,12,1
+122605,Diretor de Operacoes de Correios,1226,12,1
+122610,Diretor de Operacoes de Servicos de Armazenamento,1226,12,1
+122615,Diretor de Operacoes de Servicos de Telecomunicacoes,1226,12,1
+122620,Diretor de Operacoes de Servicos de Transporte,1226,12,1
+122705,Diretor Comercial em Operacoes de Intermediacao Financeira,1227,12,1
+122710,Diretor de Produtos Bancarios,1227,12,1
+122715,Diretor de Credito Rural,1227,12,1
+122720,Diretor de Cambio e Comercio Exterior,1227,12,1
+122725,Diretor de Compliance,1227,12,1
+122730,Diretor de Credito (Exceto Credito Imobiliario),1227,12,1
+122735,Diretor de Credito Imobiliario,1227,12,1
+122740,Diretor de Leasing,1227,12,1
+122745,Diretor de Mercado de Capitais,1227,12,1
+122750,Diretor de Recuperacao de Creditos em Operacoes de Intermediacao Financeira,1227,12,1
+122755,Diretor de Riscos de Mercado,1227,12,1
+123105,Diretor Administrativo,1231,12,1
+123110,Diretor Administrativo e Financeiro,1231,12,1
+123115,Diretor Financeiro,1231,12,1
+123205,Diretor de Recursos Humanos,1232,12,1
+123210,Diretor de Relacoes de Trabalho,1232,12,1
+123305,Diretor Comercial,1233,12,1
+123310,Diretor de Marketing,1233,12,1
+123405,Diretor de Suprimentos,1234,12,1
+123410,Diretor de Suprimentos no Servico Publico,1234,12,1
+123605,Diretor de Servicos de Informatica,1236,12,1
+123705,Diretor de Pesquisa e Desenvolvimento (P&D),1237,12,1
+123805,Diretor de Manutencao,1238,12,1
+131105,Diretor de Servicos Culturais,1311,13,1
+131110,Diretor de Servicos Sociais,1311,13,1
+131115,Gerente de Servicos Culturais,1311,13,1
+131120,Gerente de Servicos Sociais,1311,13,1
+131205,Diretor de Servicos de Saude,1312,13,1
+131210,Gerente de Servicos de Saude,1312,13,1
+131215,Tecnólogo em Gestão Hospitalar,1312,13,1
+131220,Gerontólogo,1312,13,1
+131225,Sanitarista,1312,13,1
+131305,Diretor de Instituicao Educacional da Area Privada,1313,13,1
+131310,Diretor de Instituicao Educacional Publica,1313,13,1
+131315,Gerente de Instituicao Educacional da Area Privada,1313,13,1
+131320,Gerente de Servicos Educacionais da Area Publica,1313,13,1
+141105,Gerente de Producao e Operacoes  Aquicolas,1411,14,1
+141110,Gerente de Producao e Operacoes  Florestais,1411,14,1
+141115,Gerente de Producao e Operacoes Agropecuarias,1411,14,1
+141120,Gerente de Producao e Operacoes Pesqueiras,1411,14,1
+141205,Gerente de Producao e Operacoes,1412,14,1
+141305,Gerente de Producao e Operacoes da Construcao Civil e Obras Publicas,1413,14,1
+141405,Comerciante Atacadista,1414,14,1
+141410,Comerciante Varejista,1414,14,1
+141415,Gerente de Loja e Supermercado,1414,14,1
+141420,Gerente de Operacoes de Servicos de Assistencia Tecnica,1414,14,1
+141505,Gerente de Hotel,1415,14,1
+141510,Gerente de Restaurante,1415,14,1
+141515,Gerente de Bar,1415,14,1
+141520,Gerente de Pensao,1415,14,1
+141525,Gerente de Turismo,1415,14,1
+141605,Gerente de Operacoes de Transportes,1416,14,1
+141610,Gerente de Operacoes de Correios e Telecomunicacoes,1416,14,1
+141615,Gerente de Logistica (Armazenagem e Distribuicao),1416,14,1
+141705,Gerente de Produtos Bancarios,1417,14,1
+141710,Gerente de Agencia,1417,14,1
+141715,Gerente de Cambio e Comercio Exterior,1417,14,1
+141720,Gerente de Credito e Cobranca,1417,14,1
+141725,Gerente de Credito Imobiliario,1417,14,1
+141730,Gerente de Credito Rural,1417,14,1
+141735,Gerente de Recuperacao de Credito,1417,14,1
+141805,Gerente De Administração Em Aeroportos,1418,14,1
+141810,Gerente De Empresa Aérea E Empresa De Serviços Auxiliares Ao Transporte Aéreo (Esata) Em Aeroportos,1418,14,1
+141815,Gerente De Operações Em Aeroportos,1418,14,1
+141820,Gerente De Operações De Cargas,1418,14,1
+141825,Gerente De Segurança Da Aviação Civil,1418,14,1
+141830,Gerente De Segurança Operacional (Aviação Civil),1418,14,1
+142105,Gerente Administrativo,1421,14,1
+142110,Gerente de Riscos,1421,14,1
+142115,Gerente Financeiro,1421,14,1
+142120,Tecnólogo em Gestão Administrativo- Financeira,1421,14,1
+142125,Analista De Compliance,1421,14,1
+142130,Analista De Riscos,1421,14,1
+142135,Oficial De Proteção De Dados Pessoais (Dpo),1421,14,1
+142205,Gerente de Recursos Humanos,1422,14,1
+142210,Gerente de Departamento Pessoal,1422,14,1
+142305,Gerente Comercial,1423,14,1
+142310,Gerente de Comunicacao,1423,14,1
+142315,Gerente de Marketing,1423,14,1
+142320,Gerente de Vendas,1423,14,1
+142325,Relacoes Publicas (A),1423,14,1
+142330,Analista de Negocios (A),1423,14,1
+142335,Analista de Pesquisa de Mercado (A),1423,14,1
+142340,Ouvidor,1423,14,1
+142345,Profissional de Relacoes Institucionais e Governamentais,1423,14,1
+142350,Profissonal De Relações Internacionais,1423,14,1
+142355,Analista De E-Commerce,1423,14,1
+142405,Gerente de Compras,1424,14,1
+142410,Gerente de Suprimentos,1424,14,1
+142415,Gerente de Almoxarifado,1424,14,1
+142505,Gerente de Rede,1425,14,1
+142510,Gerente de Desenvolvimento de Sistemas,1425,14,1
+142515,Gerente de Producao de Tecnologia da Informacao,1425,14,1
+142520,Gerente de Projetos de Tecnologia da Informacao,1425,14,1
+142525,Gerente de Seguranca de Tecnologia da Informacao,1425,14,1
+142530,Gerente de Suporte Tecnico de Tecnologia da Informacao,1425,14,1
+142535,Tecnólogo em Gestão da Tecnologia da Informação,1425,14,1
+142605,Gerente de Pesquisa e Desenvolvimento (P&D),1426,14,1
+142610,Especialista em Desenvolvimento de Cigarros,1426,14,1
+142705,Gerente de Projetos e Servicos de Manutencao,1427,14,1
+142710,Tecnólogo em Sistemas Biomédicos,1427,14,1
+201105,Bioengenheiro,2011,20,2
+201110,Biotecnologista,2011,20,2
+201115,Geneticista,2011,20,2
+201205,Pesquisador em Metrologia,2012,20,2
+201210,Especialista em Calibracoes Metrologicas,2012,20,2
+201215,Especialista em Ensaios Metrologicos,2012,20,2
+201220,Especialista em Instrumentacao Metrologica,2012,20,2
+201225,Especialista em Materiais de Referencia Metrologica,2012,20,2
+202105,Engenheiro Mecatronico,2021,20,2
+202110,Engenheiro de Controle e Automacao (A),2021,20,2
+202115,Tecnologo em Mecatronica,2021,20,2
+202120,Tecnologo em Automacao Industrial,2021,20,2
+203005,Pesquisador em Biologia Ambiental,2030,20,2
+203010,Pesquisador em Biologia Animal,2030,20,2
+203015,Pesquisador em Biologia de Microorganismos e Parasitas,2030,20,2
+203020,Pesquisador em Biologia Humana,2030,20,2
+203025,Pesquisador em Biologia Vegetal,2030,20,2
+203105,Pesquisador em Ciencias da Computacao e Informatica,2031,20,2
+203110,Pesquisador em Ciencias da Terra e Meio Ambiente,2031,20,2
+203115,Pesquisador em Fisica,2031,20,2
+203120,Pesquisador em Matematica,2031,20,2
+203125,Pesquisador em Quimica,2031,20,2
+203205,Pesquisador de Engenharia Civil,2032,20,2
+203210,Pesquisador de Engenharia e Tecnologia (Outras Areas da Engenharia),2032,20,2
+203215,Pesquisador de Engenharia Eletrica e Eletronica,2032,20,2
+203220,Pesquisador de Engenharia Mecanica,2032,20,2
+203225,"Pesquisador de Engenharia Metalurgica, de Minas e de Materiais",2032,20,2
+203230,Pesquisador de Engenharia Quimica,2032,20,2
+203305,Pesquisador de Clinica Medica,2033,20,2
+203310,Pesquisador de Medicina Basica,2033,20,2
+203315,Pesquisador em Medicina Veterinaria,2033,20,2
+203320,Pesquisador em Saude Coletiva,2033,20,2
+203405,Pesquisador em Ciencias Agronomicas,2034,20,2
+203410,Pesquisador em Ciencias da Pesca e Aquicultura,2034,20,2
+203415,Pesquisador em Ciencias da Zootecnia,2034,20,2
+203420,Pesquisador em Ciencias Florestais,2034,20,2
+203505,Pesquisador em Ciencias Sociais e Humanas,2035,20,2
+203510,Pesquisador em Economia,2035,20,2
+203515,Pesquisador em Ciencias da Educacao,2035,20,2
+203520,Pesquisador em Historia,2035,20,2
+203525,Pesquisador em Psicologia,2035,20,2
+204105,Perito Criminal,2041,20,2
+204110,Perito Judicial,2041,20,2
+211105,Atuario,2111,21,2
+211110,Especialista em Pesquisa Operacional,2111,21,2
+211115,Matematico,2111,21,2
+211120,Matematico Aplicado,2111,21,2
+211205,Estatistico,2112,21,2
+211210,Estatistico (Estatistica Aplicada),2112,21,2
+211215,Estatistico Teorico,2112,21,2
+212205,Engenheiro de Aplicativos em Computacao,2122,21,2
+212210,Engenheiro de Equipamentos em Computacao,2122,21,2
+212215,Engenheiros de Sistemas Operacionais em Computacao,2122,21,2
+212305,Administrador de Banco de Dados,2123,21,2
+212310,Administrador de Redes,2123,21,2
+212315,Administrador de Sistemas Operacionais,2123,21,2
+212320,Administrador em Segurança da Informação,2123,21,2
+212405,Analista de Desenvolvimento de Sistemas,2124,21,2
+212410,Analista de Redes e de Comunicacao de Dados,2124,21,2
+212415,Analista de Sistemas de Automacao,2124,21,2
+212420,Analista de Suporte Computacional,2124,21,2
+212425,Arquiteto De Soluções De Tecnologia Da Informação,2124,21,2
+212430,Analista De Testes De Tecnologia Da Informação,2124,21,2
+213105,Fisico,2131,21,2
+213110,Fisico (Acustica),2131,21,2
+213115,Fisico (Atomica e Molecular),2131,21,2
+213120,Fisico (Cosmologia),2131,21,2
+213125,Fisico (Estatistica e Matematica),2131,21,2
+213130,Fisico (Fluidos),2131,21,2
+213135,Fisico (Instrumentacao),2131,21,2
+213140,Fisico (Materia Condensada),2131,21,2
+213145,Fisico (Materiais),2131,21,2
+213150,Fisico (Medicina),2131,21,2
+213155,Fisico (Nuclear e Reatores),2131,21,2
+213160,Fisico (Optica),2131,21,2
+213165,Fisico (Particulas e Campos),2131,21,2
+213170,Fisico (Plasma),2131,21,2
+213175,Fisico (Termica),2131,21,2
+213205,Quimico,2132,21,2
+213210,Quimico Industrial,2132,21,2
+213215,Tecnólogo em Processos Químicos,2132,21,2
+213305,Astronomo,2133,21,2
+213310,Geofisico Espacial,2133,21,2
+213315,Meteorologista,2133,21,2
+213405,Geologo,2134,21,2
+213410,Geologo de Engenharia,2134,21,2
+213415,Geofisico,2134,21,2
+213420,Geoquimico,2134,21,2
+213425,Hidrogeologo,2134,21,2
+213430,Paleontologo,2134,21,2
+213435,Petrografo,2134,21,2
+213440,Oceanógrafo,2134,21,2
+214005,Engenheiro Ambiental,2140,21,2
+214010,Tecnólogo em Meio Ambiente,2140,21,2
+214105,Arquiteto de Edificacoes,2141,21,2
+214110,Arquiteto de Interiores,2141,21,2
+214115,Arquiteto de Patrimonio,2141,21,2
+214120,Arquiteto Paisagista,2141,21,2
+214125,Arquiteto Urbanista,2141,21,2
+214130,Urbanista,2141,21,2
+214205,Engenheiro Civil,2142,21,2
+214210,Engenheiro Civil (Aeroportos),2142,21,2
+214215,Engenheiro Civil (Edificacoes),2142,21,2
+214220,Engenheiro Civil (Estruturas Metalicas),2142,21,2
+214225,Engenheiro Civil (Ferrovias e Metrovias),2142,21,2
+214230,Engenheiro Civil (Geotecnia),2142,21,2
+214235,Engenheiro Civil (Hidrologia),2142,21,2
+214240,Engenheiro Civil (Hidraulica),2142,21,2
+214245,Engenheiro Civil (Pontes e Viadutos),2142,21,2
+214250,Engenheiro Civil (Portos e Vias Navegaveis),2142,21,2
+214255,Engenheiro Civil (Rodovias),2142,21,2
+214260,Engenheiro Civil (Saneamento),2142,21,2
+214265,Engenheiro Civil (Tuneis),2142,21,2
+214270,Engenheiro Civil (Transportes e Transito),2142,21,2
+214275,Engenheiro Ambiental (Desativado em 2010),2142,21,2
+214280,Tecnólogo em Construção Civil,2142,21,2
+214305,Engenheiro Eletricista,2143,21,2
+214310,Engenheiro Eletronico,2143,21,2
+214315,Engenheiro Eletricista de Manutencao,2143,21,2
+214320,Engenheiro Eletricista de Projetos,2143,21,2
+214325,Engenheiro Eletronico de Manutencao,2143,21,2
+214330,Engenheiro Eletronico de Projetos,2143,21,2
+214335,Engenheiro de Manutencao de Telecomunicacoes,2143,21,2
+214340,Engenheiro de Telecomunicacoes,2143,21,2
+214345,Engenheiro Projetista de Telecomunicacoes,2143,21,2
+214350,Engenheiro de Redes de Comunicacao,2143,21,2
+214355,Engenheiro de Controle e Automacao,2143,21,2
+214360,Tecnologo em Eletricidade,2143,21,2
+214365,Tecnologo em Eletronica,2143,21,2
+214370,Tecnólogo em Telecomunicações,2143,21,2
+214375,Engenheiro De Energia,2143,21,2
+214380,Engenheiro Biomédico,2143,21,2
+214405,Engenheiro Mecanico,2144,21,2
+214410,Engenheiro Mecanico Automotivo,2144,21,2
+214415,Engenheiro Mecanico (Energia Nuclear),2144,21,2
+214420,Engenheiro Mecanico Industrial,2144,21,2
+214425,Engenheiro Aeronautico,2144,21,2
+214430,Engenheiro Naval,2144,21,2
+214435,Tecnólogo em Fabricação Mecânica,2144,21,2
+214505,Engenheiro Quimico,2145,21,2
+214510,Engenheiro Quimico (Industria Quimica),2145,21,2
+214515,"Engenheiro Quimico (Mineracao, Metalurgia, Siderurgia, Cimenteira e Ceramica)",2145,21,2
+214520,Engenheiro Quimico (Papel e Celulose),2145,21,2
+214525,Engenheiro Quimico (Petroleo e Borracha),2145,21,2
+214530,Engenheiro Quimico (Utilidades e Meio Ambiente),2145,21,2
+214535,Tecnólogo em Produção Sulcroalcooleira,2145,21,2
+214540,Engenheiro Têxtil,2145,21,2
+214605,Engenheiro de Materiais,2146,21,2
+214610,Engenheiro Metalurgista,2146,21,2
+214615,Tecnólogo em Metalurgia,2146,21,2
+214705,Engenheiro de Minas,2147,21,2
+214710,Engenheiro de Minas (Beneficiamento),2147,21,2
+214715,Engenheiro de Minas (Lavra a Ceu Aberto),2147,21,2
+214720,Engenheiro de Minas (Lavra Subterranea),2147,21,2
+214725,Engenheiro de Minas (Pesquisa Mineral),2147,21,2
+214730,Engenheiro de Minas (Planejamento),2147,21,2
+214735,Engenheiro de Minas (Processo),2147,21,2
+214740,Engenheiro de Minas (Projeto),2147,21,2
+214745,Tecnólogo em Petróleo e Gás,2147,21,2
+214750,Tecnólogo em Rochas Ornamentais,2147,21,2
+214805,Engenheiro Agrimensor,2148,21,2
+214810,Engenheiro Cartografo,2148,21,2
+214905,Engenheiro de Producao,2149,21,2
+214910,Engenheiro de Controle de Qualidade,2149,21,2
+214915,Engenheiro de Seguranca do Trabalho,2149,21,2
+214920,Engenheiro de Riscos,2149,21,2
+214925,Engenheiro de Tempos e Movimentos,2149,21,2
+214930,Tecnólogo em Produção Industrial,2149,21,2
+214935,Tecnólogo em Segurança do Trabalho,2149,21,2
+214940,Higienista Ocupacional,2149,21,2
+214945,Engenheiro de Logistica,2149,21,2
+215105,Agente de Manobra e Docagem,2151,21,2
+215110,Capitao de Manobra da Marinha Mercante,2151,21,2
+215115,Comandante da Marinha Mercante,2151,21,2
+215120,Coordenador de Operacoes de Combate À Poluicao no Meio Aquaviario,2151,21,2
+215125,Imediato da Marinha Mercante,2151,21,2
+215130,Inspetor de Terminal,2151,21,2
+215135,Inspetor Naval,2151,21,2
+215140,Oficial de Quarto de Navegacao da Marinha Mercante,2151,21,2
+215145,Pratico de Portos da Marinha Mercante,2151,21,2
+215150,Vistoriador Naval,2151,21,2
+215205,Oficial Superior de Maquinas da Marinha Mercante,2152,21,2
+215210,Primeiro Oficial de Maquinas da Marinha Mercante,2152,21,2
+215215,Segundo Oficial de Maquinas da Marinha Mercante,2152,21,2
+215220,Superintendente Tecnico no Transporte Aquaviario,2152,21,2
+215305,Piloto de Aeronaves,2153,21,2
+215310,Piloto de Ensaios em Voo,2153,21,2
+215315,Instrutor de Voo,2153,21,2
+221105,Biologo,2211,22,2
+221205,Biomédico,2212,22,2
+222105,Engenheiro Agricola,2221,22,2
+222110,Engenheiro Agronomo,2221,22,2
+222115,Engenheiro de Pesca,2221,22,2
+222120,Engenheiro Florestal,2221,22,2
+222125,Tecnólogo Em Agronegócio,2221,22,2
+222205,Engenheiro de Alimentos,2222,22,2
+222215,Tecnólogo em Alimentos,2222,22,2
+223101,Medico Acupunturista (Desativado em 04/2011),2231,22,2
+223102,Medico Alergista e Imunologista (Desativado em 04/2011),2231,22,2
+223103,Medico Anatomopatologista (Desativado em 04/2011),2231,22,2
+223104,Medico Anestesiologista (Desativado em 04/2011),2231,22,2
+223105,Medico Angiologista (Desativado em 04/2011),2231,22,2
+223106,Medico Cardiologista (Desativado em 04/2011),2231,22,2
+223107,Medico Cirurgiao Cardiovascular (Desativado em 04/2011),2231,22,2
+223108,Medico Cirurgiao de Cabeca e Pescoco (Desativado em 04/2011),2231,22,2
+223109,Medico Cirurgiao do Aparelho Digestivo (Desativado em 04/2011),2231,22,2
+223110,Medico Cirurgiao Geral (Desativado em 04/2011),2231,22,2
+223111,Medico Cirurgiao Pediatrico (Desativado em 04/2011),2231,22,2
+223112,Medico Cirurgiao Plastico (Desativado em 04/2011),2231,22,2
+223113,Medico Cirurgiao Toracico (Desativado em 04/2011),2231,22,2
+223114,Medico Citopatologista (Desativado em 04/2011),2231,22,2
+223115,Medico Clinico (Desativado em 04/2011),2231,22,2
+223116,Medico de Familia e Comunidade (Desativado em 04/2011),2231,22,2
+223117,Medico Dermatologista (Desativado em 04/2011),2231,22,2
+223118,Medico do Trabalho (Desativado em 04/2011),2231,22,2
+223119,Medico em Eletroencefalografia (Desativado em 04/2011),2231,22,2
+223120,Medico em Endoscopia (Desativado em 04/2011),2231,22,2
+223121,Medico em Medicina de Trafego (Desativado em 04/2011),2231,22,2
+223122,Medico em Medicina Intensiva (Desativado em 04/2011),2231,22,2
+223123,Medico em Medicina Nuclear (Desativado em 04/2011),2231,22,2
+223124,Medico em Radiologia e Diagnostico por Imagem (Desativado em 04/2011),2231,22,2
+223125,Medico Endocrinologista e Metabologista (Desativado em 04/2011),2231,22,2
+223126,Medico Fisiatra (Desativado em 04/2011),2231,22,2
+223127,Medico Foniatra (Desativado em 04/2011),2231,22,2
+223128,Medico Gastroenterologista,2231,22,2
+223129,Medico Generalista (Desativado em 04/2011),2231,22,2
+223130,Medico Geneticista (Desativado em 04/2011),2231,22,2
+223131,Medico Geriatra (Desativado em 04/2011),2231,22,2
+223132,Medico Ginecologista e Obstetra (Desativado em 04/2011),2231,22,2
+223133,Medico Hematologista (Desativado em 04/2011),2231,22,2
+223134,Medico Hemoterapeuta (Desativado em 04/2011),2231,22,2
+223135,Medico Homeopata (Desativado em 04/2011),2231,22,2
+223136,Medico Infectologista (Desativado em 04/2011),2231,22,2
+223137,Medico Legista (Desativado em 04/2011),2231,22,2
+223138,Medico Mastologista (Desativado em 04/2011),2231,22,2
+223139,Medico Nefrologista (Desativado em 04/2011),2231,22,2
+223140,Medico Neurocirurgiao (Desativado em 04/2011),2231,22,2
+223141,Medico Neurofisiologista (Desativado em 04/2011),2231,22,2
+223142,Medico Neurologista (Desativado em 04/2011),2231,22,2
+223143,Medico Nutrologista (Desativado em 04/2011),2231,22,2
+223144,Medico Oftalmologista (Desativado em 04/2011),2231,22,2
+223145,Medico Oncologista (Desativado em 04/2011),2231,22,2
+223146,Medico Ortopedista e Traumatologista (Desativado em 04/2011),2231,22,2
+223147,Medico Otorrinolaringologista (Desativado em 04/2011),2231,22,2
+223148,Medico Patologista Clinico (Desativado em 04/2011),2231,22,2
+223149,Medico Pediatra (Desativado em 04/2011),2231,22,2
+223150,Medico Perito (Desativado em 04/2011),2231,22,2
+223151,Medico Pneumologista (Desativado em 04/2011),2231,22,2
+223152,Medico Proctologista (Desativado em 04/2011),2231,22,2
+223153,Medico Psiquiatra (Desativado em 04/2011),2231,22,2
+223154,Medico Radioterapeuta (Desativado em 04/2011),2231,22,2
+223155,Medico Reumatologista (Desativado em 04/2011),2231,22,2
+223156,Medico Sanitarista (Desativado em 04/2011),2231,22,2
+223157,Medico Urologista (Desativado em 04/2011),2231,22,2
+223162,Médico da Estratégia de Saúde da Família (Desativado em 04/2011),2231,22,2
+223204,Cirurgiao Dentista - Auditor,2232,22,2
+223208,Cirurgiao Dentista - Clinico Geral,2232,22,2
+223212,Cirurgiao Dentista - Endodontista,2232,22,2
+223216,Cirurgiao Dentista - Epidemiologista,2232,22,2
+223220,Cirurgiao Dentista - Estomatologista,2232,22,2
+223224,Cirurgiao Dentista - Implantodontista,2232,22,2
+223228,Cirurgiao Dentista - Odontogeriatra,2232,22,2
+223232,Cirurgiao Dentista - Odontologista Legal,2232,22,2
+223236,Cirurgiao Dentista - Odontopediatra,2232,22,2
+223240,Cirurgiao Dentista - Ortopedista e Ortodontista,2232,22,2
+223244,Cirurgiao Dentista - Patologista Bucal,2232,22,2
+223248,Cirurgiao Dentista - Periodontista,2232,22,2
+223252,Cirurgiao Dentista - Protesiologo Bucomaxilofacial,2232,22,2
+223256,Cirurgiao Dentista - Protesista,2232,22,2
+223260,Cirurgiao Dentista - Radiologista,2232,22,2
+223264,Cirurgiao Dentista - Reabilitador Oral,2232,22,2
+223268,Cirurgiao Dentista - Traumatologista Bucomaxilofacial,2232,22,2
+223272,Cirurgiao Dentista de Saude Coletiva,2232,22,2
+223276,Cirurgião Dentista - Odontologia do Trabalho,2232,22,2
+223280,Cirurgião Dentista - Dentística,2232,22,2
+223284,Cirurgião Dentista - Disfunção Temporomandibular e Dor Orofacial,2232,22,2
+223288,Cirurgião Dentista - Odontologia para Pacientes com Necessidades Especiais,2232,22,2
+223293,Cirurgião-Dentista da Estratégia de Saúde da Família,2232,22,2
+223305,Medico Veterinario,2233,22,2
+223310,Zootecnista,2233,22,2
+223405,Farmaceutico,2234,22,2
+223410,Farmaceutico Bioquimico,2234,22,2
+223415,Farmaceutico Analista Clinico,2234,22,2
+223420,Farmaceutico de Alimentos,2234,22,2
+223425,Farmaceutico Praticas Integrativas e Complementares,2234,22,2
+223430,Farmaceutico em Saude Publica,2234,22,2
+223435,Farmaceutico Industrial,2234,22,2
+223440,Farmaceutico Toxicologista,2234,22,2
+223445,Farmaceutico Hospitalar e Clinico,2234,22,2
+223505,Enfermeiro,2235,22,2
+223510,Enfermeiro Auditor,2235,22,2
+223515,Enfermeiro de Bordo,2235,22,2
+223520,Enfermeiro de Centro Cirurgico,2235,22,2
+223525,Enfermeiro de Terapia Intensiva,2235,22,2
+223530,Enfermeiro do Trabalho,2235,22,2
+223535,Enfermeiro Nefrologista,2235,22,2
+223540,Enfermeiro Neonatologista,2235,22,2
+223545,Enfermeiro Obstetrico,2235,22,2
+223550,Enfermeiro Psiquiatrico,2235,22,2
+223555,Enfermeiro Puericultor e Pediatrico,2235,22,2
+223560,Enfermeiro Sanitarista,2235,22,2
+223565,Enfermeiro da Estratégia de Saúde da Família,2235,22,2
+223570,Perfusionista,2235,22,2
+223575,Obstetriz,2235,22,2
+223605,Fisioterapeuta Geral,2236,22,2
+223610,Fonoaudiologo (Desativado em 23/08/2004),2236,22,2
+223615,Ortoptista (Desativado em 01/2009),2236,22,2
+223620,Terapeuta Ocupacional (Desativado em 01/2009),2236,22,2
+223625,Fisioterapeuta Respiratória,2236,22,2
+223630,Fisioterapeuta Neurofuncional,2236,22,2
+223635,Fisioterapeuta Traumato-Ortopédica Funcional,2236,22,2
+223640,Fisioterapeuta Osteopata,2236,22,2
+223645,Fisioterapeuta Quiropraxista,2236,22,2
+223650,Fisioterapeuta Acupunturista,2236,22,2
+223655,Fisioterapeuta Esportivo,2236,22,2
+223660,Fisioterapeuta  do Trabalho,2236,22,2
+223705,Dietista,2237,22,2
+223710,Nutricionista,2237,22,2
+223810,Fonoaudiologo,2238,22,2
+223815,Fonoaudiologo Educacional,2238,22,2
+223820,Fonoaudiologo em Audiologia,2238,22,2
+223825,Fonoaudiologo em Disfagia,2238,22,2
+223830,Fonoaudiologo em Linguagem,2238,22,2
+223835,Fonoaudiologo em Motricidade Orofacial,2238,22,2
+223840,Fonoaudiologo em Saude Coletiva,2238,22,2
+223845,Fonoaudiologo em Voz,2238,22,2
+223905,Terapeuta Ocupacional,2239,22,2
+223910,Ortoptista,2239,22,2
+223915,Musicoterapeuta (A),2239,22,2
+224105,Avaliador Fisico,2241,22,2
+224110,Ludomotricista,2241,22,2
+224115,Preparador de Atleta,2241,22,2
+224120,Preparador Fisico,2241,22,2
+224125,Tecnico de Desporto Individual e Coletivo (Exceto Futebol),2241,22,2
+224130,Tecnico de Laboratorio e Fiscalizacao Desportiva,2241,22,2
+224135,Treinador Profissional de Futebol,2241,22,2
+224140,Profissional De Educação Física Na Saúde,2241,22,2
+225103,Médico Infectologista,2251,22,2
+225105,Médico Acupunturista,2251,22,2
+225106,Médico Legista,2251,22,2
+225109,Médico Nefrologista,2251,22,2
+225110,Médico Alergista e Imunologista,2251,22,2
+225112,Médico Neurologista,2251,22,2
+225115,Médico Angiologista,2251,22,2
+225118,Médico Nutrologista,2251,22,2
+225120,Médico Cardiologista,2251,22,2
+225121,Médico Oncologista Clínico,2251,22,2
+225122,Médico Cancerologista Pediátrico,2251,22,2
+225124,Médico Pediatra,2251,22,2
+225125,Médico Clínico,2251,22,2
+225127,Médico Pneumologista,2251,22,2
+225130,Médico de Família e Comunidade,2251,22,2
+225133,Médico Psiquiatra,2251,22,2
+225135,Médico Dermatologista,2251,22,2
+225136,Médico Reumatologista,2251,22,2
+225139,Médico Sanitarista,2251,22,2
+225140,Médico do Trabalho,2251,22,2
+225142,Médico da Estratégia de Saúde da Família,2251,22,2
+225145,Médico em Medicina de Tráfego,2251,22,2
+225148,Médico Anatomopatologista,2251,22,2
+225150,Médico em Medicina Intensiva,2251,22,2
+225151,Médico Anestesiologista,2251,22,2
+225154,Médico Antroposofico,2251,22,2
+225155,Médico Endocrinologista e Metabologista,2251,22,2
+225160,Médico Fisiatra,2251,22,2
+225165,Médico Gastroenterologista,2251,22,2
+225170,Médico Generalista,2251,22,2
+225175,Médico Geneticista,2251,22,2
+225180,Médico Geriatra,2251,22,2
+225185,Médico Hematologista,2251,22,2
+225195,Médico Homeopata,2251,22,2
+225203,Médico em Cirurgia Vascular,2252,22,2
+225210,Médico Cirurgião Cardiovascular,2252,22,2
+225215,Médico Cirurgião de Cabeça e Pescoço,2252,22,2
+225220,Médico Cirurgião do Aparelho Digestivo,2252,22,2
+225225,Médico Cirurgião Geral,2252,22,2
+225230,Médico Cirurgião Pediátrico,2252,22,2
+225235,Médico Cirurgião Plástico,2252,22,2
+225240,Médico Cirurgião Torácico,2252,22,2
+225250,Médico Ginecologista e Obstetra,2252,22,2
+225255,Médico Mastologista,2252,22,2
+225260,Médico Neurocirurgião,2252,22,2
+225265,Médico Oftalmologista,2252,22,2
+225270,Médico Ortopedista e Traumatologista,2252,22,2
+225275,Médico Otorrinolaringologista,2252,22,2
+225280,Médico Coloproctologista,2252,22,2
+225285,Médico Urologista,2252,22,2
+225290,Médico Cancerologista Cirurgíco,2252,22,2
+225295,Médico Cirurgião da Mão,2252,22,2
+225305,Médico Citopatologista,2253,22,2
+225310,Médico em Endoscopia,2253,22,2
+225315,Médico em Medicina Nuclear,2253,22,2
+225320,Médico em Radiologia e Diagnóstico por Imagem,2253,22,2
+225325,Médico Patologista,2253,22,2
+225330,Médico Radioterapeuta,2253,22,2
+225335,Médico Patologista Clínico / Medicina Laboratorial,2253,22,2
+225340,Médico Hemoterapeuta,2253,22,2
+225345,Médico Hiperbarista,2253,22,2
+225350,Médico Neurofisiologista Clínico,2253,22,2
+225355,Médico Radiologista Intervencionista,2253,22,2
+226105,Quiropraxista,2261,22,2
+226110,Osteopata,2261,22,2
+226305,Musicoterapeuta,2263,22,2
+226310,Arteterapeuta,2263,22,2
+226315,Equoterapeuta,2263,22,2
+226320,Naturólogo,2263,22,2
+231105,Professor de Nivel Superior na Educacao Infantil (Quatro a Seis Anos),2311,23,2
+231110,Professor de Nivel Superior na Educacao Infantil (Zero a Tres Anos),2311,23,2
+231205,Professor da  Educacao de Jovens e Adultos do Ensino Fundamental (Primeira a Quarta Serie),2312,23,2
+231210,Professor de Nivel Superior do Ensino Fundamental (Primeira a Quarta Serie),2312,23,2
+231305,Professor de Ciencias Exatas e Naturais do Ensino Fundamental,2313,23,2
+231310,Professor de Educacao Artistica do Ensino Fundamental,2313,23,2
+231315,Professor de Educacao Fisica do Ensino Fundamental,2313,23,2
+231320,Professor de Geografia do Ensino Fundamental,2313,23,2
+231325,Professor de Historia do Ensino Fundamental,2313,23,2
+231330,Professor de Lingua Estrangeira Moderna do Ensino Fundamental,2313,23,2
+231335,Professor de Lingua Portuguesa do Ensino Fundamental,2313,23,2
+231340,Professor de Matematica do Ensino Fundamental,2313,23,2
+232105,Professor de Artes no Ensino Medio,2321,23,2
+232110,Professor de Biologia no Ensino Medio,2321,23,2
+232115,Professor de Disciplinas Pedagogicas no Ensino Medio,2321,23,2
+232120,Professor de Educacao Fisica no Ensino Medio,2321,23,2
+232125,Professor de Filosofia no Ensino Medio,2321,23,2
+232130,Professor de Fisica no Ensino Medio,2321,23,2
+232135,Professor de Geografia no Ensino Medio,2321,23,2
+232140,Professor de Historia no Ensino Medio,2321,23,2
+232145,Professor de Lingua e Literatura Brasileira no Ensino Medio,2321,23,2
+232150,Professor de Lingua Estrangeira Moderna no Ensino Medio,2321,23,2
+232155,Professor de Matematica no Ensino Medio,2321,23,2
+232160,Professor de Psicologia no Ensino Medio,2321,23,2
+232165,Professor de Quimica no Ensino Medio,2321,23,2
+232170,Professor de Sociologia no Ensino Medio,2321,23,2
+233105,Professor da Area de Meio Ambiente,2331,23,2
+233110,Professor de Desenho Tecnico,2331,23,2
+233115,Professor de Tecnicas Agricolas,2331,23,2
+233120,Professor de Tecnicas Comerciais e Secretariais,2331,23,2
+233125,Professor de Tecnicas de Enfermagem,2331,23,2
+233130,Professor de Tecnicas Industriais,2331,23,2
+233135,Professor de Tecnologia e Calculo Tecnico,2331,23,2
+233205,Instrutor de Aprendizagem e Treinamento Agropecuario,2332,23,2
+233210,Instrutor de Aprendizagem e Treinamento Industrial,2332,23,2
+233215,Professor de Aprendizagem e Treinamento Comercial,2332,23,2
+233220,Professor Instrutor de Ensino e Aprendizagem Agroflorestal,2332,23,2
+233225,Professor Instrutor de Ensino e Aprendizagem em Servicos,2332,23,2
+234105,Professor de Matematica Aplicada (No Ensino Superior),2341,23,2
+234110,Professor de Matematica Pura (No Ensino Superior),2341,23,2
+234115,Professor de Estatistica (No Ensino Superior),2341,23,2
+234120,Professor de Computacao (No Ensino Superior),2341,23,2
+234125,Professor de Pesquisa Operacional (No Ensino Superior),2341,23,2
+234205,Professor de Fisica (Ensino Superior),2342,23,2
+234210,Professor de Quimica (Ensino Superior),2342,23,2
+234215,Professor de Astronomia (Ensino Superior),2342,23,2
+234305,Professor de Arquitetura,2343,23,2
+234310,Professor de Engenharia,2343,23,2
+234315,Professor de Geofisica,2343,23,2
+234320,Professor de Geologia,2343,23,2
+234405,Professor de Ciencias Biologicas do Ensino Superior,2344,23,2
+234410,Professor de Educacao Fisica no Ensino Superior,2344,23,2
+234415,Professor de Enfermagem do Ensino Superior,2344,23,2
+234420,Professor de Farmacia e Bioquimica,2344,23,2
+234425,Professor de Fisioterapia,2344,23,2
+234430,Professor de Fonoaudiologia,2344,23,2
+234435,Professor de Medicina,2344,23,2
+234440,Professor de Medicina Veterinaria,2344,23,2
+234445,Professor de Nutricao,2344,23,2
+234450,Professor de Odontologia,2344,23,2
+234455,Professor de Terapia Ocupacional,2344,23,2
+234460,Professor de Zootecnia do Ensino Superior,2344,23,2
+234505,Professor de Ensino Superior na Area de Didatica,2345,23,2
+234510,Professor de Ensino Superior na Area de Orientacao Educacional,2345,23,2
+234515,Professor de Ensino Superior na Area de Pesquisa Educacional,2345,23,2
+234520,Professor de Ensino Superior na Area de Pratica de Ensino,2345,23,2
+234604,Professor de Lingua Alema,2346,23,2
+234608,Professor de Lingua Italiana,2346,23,2
+234612,Professor de Lingua Francesa,2346,23,2
+234616,Professor de Lingua Inglesa,2346,23,2
+234620,Professor de Lingua Espanhola,2346,23,2
+234624,Professor de Lingua Portuguesa,2346,23,2
+234628,Professor de Literatura Brasileira,2346,23,2
+234632,Professor de Literatura Portuguesa,2346,23,2
+234636,Professor de Literatura Alema,2346,23,2
+234640,Professor de Literatura Comparada,2346,23,2
+234644,Professor de Literatura Espanhola,2346,23,2
+234648,Professor de Literatura Francesa,2346,23,2
+234652,Professor de Literatura Inglesa,2346,23,2
+234656,Professor de Literatura Italiana,2346,23,2
+234660,Professor de Literatura de Linguas Estrangeiras Modernas,2346,23,2
+234664,Professor de Outras Linguas e Literaturas,2346,23,2
+234668,Professor de Linguas Estrangeiras Modernas,2346,23,2
+234672,Professor de Linguistica e Linguistica Aplicada,2346,23,2
+234676,Professor de Filologia e Critica Textual,2346,23,2
+234680,Professor de Semiotica,2346,23,2
+234684,Professor de Teoria da Literatura,2346,23,2
+234705,Professor de Antropologia do Ensino Superior,2347,23,2
+234710,Professor de Arquivologia do Ensino Superior,2347,23,2
+234715,Professor de Biblioteconomia do Ensio Superior,2347,23,2
+234720,Professor de Ciencia Politica do Ensino Superior,2347,23,2
+234725,Professor de Comunicacao Social do Ensino Superior,2347,23,2
+234730,Professor de Direito do Ensino Superior,2347,23,2
+234735,Professor de Filosofia do Ensino Superior,2347,23,2
+234740,Professor de Geografia do Ensino Superior,2347,23,2
+234745,Professor de Historia do Ensino Superior,2347,23,2
+234750,Professor de Jornalismo,2347,23,2
+234755,Professor de Museologia do Ensino Superior,2347,23,2
+234760,Professor de Psicologia do Ensino Superior,2347,23,2
+234765,Professor de Servico Social do Ensino Superior,2347,23,2
+234770,Professor de Sociologia do Ensino Superior,2347,23,2
+234805,Professor de Economia,2348,23,2
+234810,Professor de Administracao,2348,23,2
+234815,Professor de Contabilidade,2348,23,2
+234905,Professor de Artes do Espetaculo no Ensino Superior,2349,23,2
+234910,Professor de Artes Visuais no Ensino Superior (Artes Plasticas e Multimidia),2349,23,2
+234915,Professor de Musica no Ensino Superior,2349,23,2
+239205,Professor de Alunos com Deficiencia Auditiva e Surdos,2392,23,2
+239210,Professor de Alunos com Deficiencia Fisica,2392,23,2
+239215,Professor de Alunos com Deficiencia Mental,2392,23,2
+239220,Professor de Alunos com Deficiencia Multipla,2392,23,2
+239225,Professor de Alunos com Deficiencia Visual,2392,23,2
+239405,Coordenador Pedagogico,2394,23,2
+239410,Orientador Educacional,2394,23,2
+239415,Pedagogo,2394,23,2
+239420,Professor de Tecnicas e Recursos Audiovisuais,2394,23,2
+239425,Psicopedagogo,2394,23,2
+239430,Supervisor de Ensino,2394,23,2
+239435,Designer Educacional,2394,23,2
+239440,Neuropsicopedagogo Clinico,2394,23,2
+239445,Neuropsicopedagogo Institucional,2394,23,2
+241005,Advogado,2410,24,2
+241010,Advogado de Empresa,2410,24,2
+241015,Advogado (Direito Civil),2410,24,2
+241020,Advogado (Direito Publico),2410,24,2
+241025,Advogado (Direito Penal),2410,24,2
+241030,Advogado (Areas Especiais),2410,24,2
+241035,Advogado (Direito do Trabalho),2410,24,2
+241040,Consultor Juridico,2410,24,2
+241205,Advogado da Uniao,2412,24,2
+241210,Procurador Autarquico,2412,24,2
+241215,Procurador da Fazenda Nacional,2412,24,2
+241220,Procurador do Estado,2412,24,2
+241225,Procurador do Municipio,2412,24,2
+241230,Procurador Federal,2412,24,2
+241235,Procurador Fundacional,2412,24,2
+241305,Oficial de Registro de Contratos Maritimos,2413,24,2
+241310,Oficial do Registro Civil de Pessoas Juridicas,2413,24,2
+241315,Oficial do Registro Civil de Pessoas Naturais,2413,24,2
+241320,Oficial do Registro de Distribuicoes,2413,24,2
+241325,Oficial do Registro de Imoveis,2413,24,2
+241330,Oficial do Registro de Titulos e Documentos,2413,24,2
+241335,Tabeliao de Notas,2413,24,2
+241340,Tabeliao de Protestos,2413,24,2
+241405,Conselheiro Julgador,2414,24,2
+242205,Procurador da Republica,2422,24,2
+242210,Procurador de Justica,2422,24,2
+242215,Procurador de Justica Militar,2422,24,2
+242220,Procurador do Trabalho,2422,24,2
+242225,Procurador Regional da Republica,2422,24,2
+242230,Procurador Regional do Trabalho,2422,24,2
+242235,Promotor de Justica,2422,24,2
+242240,Subprocurador de Justica Militar,2422,24,2
+242245,Subprocurador-Geral da Republica,2422,24,2
+242250,Subprocurador-Geral do Trabalho,2422,24,2
+242305,Delegado de Policia,2423,24,2
+242405,Defensor Publico,2424,24,2
+242410,Procurador da Assistencia Judiciaria,2424,24,2
+242905,Oficial de Inteligencia,2429,24,2
+242910,Oficial Tecnico de Inteligencia,2429,24,2
+251105,Antropologo,2511,25,2
+251110,Arqueologo,2511,25,2
+251115,Cientista Politico,2511,25,2
+251120,Sociologo,2511,25,2
+251205,Economista,2512,25,2
+251210,Economista Agroindustrial,2512,25,2
+251215,Economista Financeiro,2512,25,2
+251220,Economista Industrial,2512,25,2
+251225,Economista do Setor Publico,2512,25,2
+251230,Economista Ambiental,2512,25,2
+251235,Economista Regional e Urbano,2512,25,2
+251305,Geografo,2513,25,2
+251405,Filosofo,2514,25,2
+251505,Psicologo Educacional,2515,25,2
+251510,Psicologo Clinico,2515,25,2
+251515,Psicologo do Esporte,2515,25,2
+251520,Psicologo Hospitalar,2515,25,2
+251525,Psicologo Juridico,2515,25,2
+251530,Psicologo Social,2515,25,2
+251535,Psicologo do Transito,2515,25,2
+251540,Psicologo do Trabalho,2515,25,2
+251545,Neuropsicologo,2515,25,2
+251550,Psicanalista,2515,25,2
+251555,Psicólogo Acupunturista,2515,25,2
+251605,Assistente Social,2516,25,2
+251610,Economista Domestico,2516,25,2
+252105,Administrador,2521,25,2
+252205,Auditor (Contadores e Afins),2522,25,2
+252210,Contador,2522,25,2
+252215,Perito Contabil,2522,25,2
+252305,Secretaria  Executiva,2523,25,2
+252310,Secretario  Bilingue,2523,25,2
+252315,Secretaria Trilingue,2523,25,2
+252320,Tecnólogo em Secretariado Escolar,2523,25,2
+252405,Analista de Recursos Humanos,2524,25,2
+252505,Administrador de Fundos e Carteiras de Investimento,2525,25,2
+252510,Analista de Cambio,2525,25,2
+252515,Analista de Cobranca (Instituicoes Financeiras),2525,25,2
+252525,Analista de Credito (Instituicoes Financeiras),2525,25,2
+252530,Analista de Credito Rural,2525,25,2
+252535,Analista de Leasing,2525,25,2
+252540,Analista de Produtos Bancarios,2525,25,2
+252545,Analista Financeiro (Instituicoes Financeiras),2525,25,2
+252550,Profissional de Relações com Investidores,2525,25,2
+252605,Gestor em Segurança,2526,25,2
+252705,Analista de Pcp (Programacao e Controle da Producao),2527,25,2
+252710,Analista de Planejamento de Materiais,2527,25,2
+252715,Analista de Logistica,2527,25,2
+252720,Analista de Projetos Logisticos,2527,25,2
+252725,Analista de Gestao de Estoque,2527,25,2
+253105,Relacoes Publicas,2531,25,2
+253110,Redator de Publicidade,2531,25,2
+253115,Agente Publicitario,2531,25,2
+253120,Analista de Negocios,2531,25,2
+253125,Analista de Pesquisa de Mercado,2531,25,2
+253130,Diretor de Criacao,2531,25,2
+253135,Diretor de Contas (Publicidade),2531,25,2
+253140,Diretor de Arte (Publicidade),2531,25,2
+253145,Diretor de Midia (Publicidade),2531,25,2
+253150,Agenciador de Propaganda (A),2531,25,2
+253205,Gerente de Captacao (Fundos e Investimentos Institucionais),2532,25,2
+253210,Gerente de Clientes Especiais (Private),2532,25,2
+253215,Gerente de Contas - Pessoa Fisica e Juridica,2532,25,2
+253220,Gerente de Grandes Contas (Corporate),2532,25,2
+253225,Operador de Negocios,2532,25,2
+253305,"Corretor de Valores, Ativos Financeiros, Mercadorias e Derivativos",2533,25,2
+253405,Analista De Mídias Sociais,2534,25,2
+253410,Influenciador Digital,2534,25,2
+254105,Auditor-Fiscal da Receita Federal,2541,25,2
+254110,Tecnico da Receita Federal,2541,25,2
+254205,Auditor-Fiscal da Previdencia Social,2542,25,2
+254305,Auditor-Fiscal do Trabalho,2543,25,2
+254310,Agente de Higiene e Seguranca,2543,25,2
+254405,Fiscal de Tributos Estadual,2544,25,2
+254410,Fiscal de Tributos Municipal,2544,25,2
+254415,Tecnico de Tributos Estadual,2544,25,2
+254420,Tecnico de Tributos Municipal,2544,25,2
+254505,Fiscal de Atividades Urbanas,2545,25,2
+261105,Arquivista Pesquisador (Jornalismo),2611,26,2
+261110,Assessor de Imprensa,2611,26,2
+261115,Diretor de Redacao,2611,26,2
+261120,Editor,2611,26,2
+261125,Jornalista,2611,26,2
+261130,Produtor de Texto,2611,26,2
+261135,Reporter (Exclusive Radio e Televisao),2611,26,2
+261140,Revisor de Texto,2611,26,2
+261205,Bibliotecario,2612,26,2
+261210,Documentalista,2612,26,2
+261215,Analista de Informacoes (Pesquisador de Informacoes de Rede),2612,26,2
+261305,Arquivista,2613,26,2
+261310,Museologo,2613,26,2
+261405,Filologo,2614,26,2
+261410,Interprete,2614,26,2
+261415,Linguista,2614,26,2
+261420,Tradutor,2614,26,2
+261425,Intérprete de Língua de Sinais,2614,26,2
+261430,Audiodescritor,2614,26,2
+261505,Autor-Roteirista,2615,26,2
+261510,Critico,2615,26,2
+261515,Escritor de Ficcao,2615,26,2
+261520,Escritor de nao Ficcao,2615,26,2
+261525,Poeta,2615,26,2
+261530,Redator de Textos Tecnicos,2615,26,2
+261605,Editor de Jornal,2616,26,2
+261610,Editor de Livro,2616,26,2
+261615,Editor de Midia Eletronica,2616,26,2
+261620,Editor de Revista,2616,26,2
+261625,Editor de Revista Cientifica,2616,26,2
+261705,Ancora de Radio e Televisao,2617,26,2
+261710,Comentarista de Radio e Televisao,2617,26,2
+261715,Locutor de Radio e Televisao,2617,26,2
+261720,Locutor Publicitario de Radio e Televisao,2617,26,2
+261725,Narrador em Programas de Radio e Televisao,2617,26,2
+261730,Reporter de Radio e Televisao,2617,26,2
+261805,Fotografo,2618,26,2
+261810,Fotografo Publicitario,2618,26,2
+261815,Fotografo Retratista,2618,26,2
+261820,Repórter Fotográfico,2618,26,2
+261905,Continuista,2619,26,2
+261910,Assistente de Direcao (Tv),2619,26,2
+262105,Produtor Cultural,2621,26,2
+262110,Produtor Cinematografico,2621,26,2
+262115,Produtor de Radio,2621,26,2
+262120,Produtor de Teatro,2621,26,2
+262125,Produtor de Televisao,2621,26,2
+262130,Tecnólogo em Produção Fonográfica,2621,26,2
+262135,Tecnólogo em Produção Audiovisual,2621,26,2
+262205,Diretor de Cinema,2622,26,2
+262210,Diretor de Programas de Radio,2622,26,2
+262215,Diretor de Programas de Televisao,2622,26,2
+262220,Diretor Teatral,2622,26,2
+262225,Diretor de Programacao,2622,26,2
+262230,Diretor de Producao,2622,26,2
+262235,Diretor Artistico,2622,26,2
+262305,Cenografo Carnavalesco e Festas Populares,2623,26,2
+262310,Cenografo de Cinema,2623,26,2
+262315,Cenografo de Eventos,2623,26,2
+262320,Cenografo de Teatro,2623,26,2
+262325,Cenografo de Tv,2623,26,2
+262330,Diretor de Arte,2623,26,2
+262405,Artista (Artes Visuais),2624,26,2
+262410,Desenhista Industrial Grafico (Designer Grafico),2624,26,2
+262415,Conservador-Restaurador de Bens  Culturais,2624,26,2
+262420,Desenhista Industrial de Produto (Designer de Produto),2624,26,2
+262425,Desenhista Industrial de Produto de Moda (Designer de Moda),2624,26,2
+262505,Ator,2625,26,2
+262605,Compositor,2626,26,2
+262610,Musico Arranjador,2626,26,2
+262615,Musico Regente,2626,26,2
+262620,Musicologo,2626,26,2
+262705,Musico Interprete Cantor,2627,26,2
+262710,Musico Interprete Instrumentista,2627,26,2
+262805,Assistente de Coreografia,2628,26,2
+262810,Bailarino (Exceto Dancas Populares),2628,26,2
+262815,Coreografo,2628,26,2
+262820,Dramaturgo de Danca,2628,26,2
+262825,Ensaiador de Danca,2628,26,2
+262830,Professor de Danca,2628,26,2
+262905,Decorador de Interiores de Nivel Superior,2629,26,2
+263105,Ministro de Culto Religioso,2631,26,2
+263110,Missionario,2631,26,2
+263115,Teologo,2631,26,2
+271105,Chefe de Cozinha (Desativado em 2010),2711,27,2
+271110,Tecnólogo em Gastronomia,2711,27,2
+300105,Tecnico em Mecatronica - Automacao da Manufatura,3001,30,3
+300110,Tecnico em Mecatronica - Robotica,3001,30,3
+300305,Tecnico em Eletromecanica,3003,30,3
+301105,Tecnico de Laboratorio Industrial,3011,30,3
+301110,Tecnico de Laboratorio de Analises Fisico-Quimicas (Materiais de Construcao),3011,30,3
+301115,Tecnico Quimico de Petroleo,3011,30,3
+301205,Tecnico de Apoio À Bioengenharia,3012,30,3
+311105,Tecnico Quimico,3111,31,3
+311110,Tecnico de Celulose e Papel,3111,31,3
+311115,Tecnico em Curtimento,3111,31,3
+311205,Tecnico em Petroquimica,3112,31,3
+311305,"Tecnico em Materiais, Produtos Ceramicos e Vidros",3113,31,3
+311405,Tecnico em Borracha,3114,31,3
+311410,Tecnico em Plastico,3114,31,3
+311505,Tecnico de Controle de Meio Ambiente,3115,31,3
+311510,Tecnico de Meteorologia,3115,31,3
+311515,"Tecnico de Utilidade (Producao e Distribuicao de Vapor, Gases, Oleos, Combustiveis, Energia)",3115,31,3
+311520,Tecnico em Tratamento de Efluentes,3115,31,3
+311605,Tecnico Textil,3116,31,3
+311610,Tecnico Textil (Tratamentos Quimicos),3116,31,3
+311615,Tecnico Textil de Fiacao,3116,31,3
+311620,Tecnico Textil de Malharia,3116,31,3
+311625,Tecnico Textil de Tecelagem,3116,31,3
+311705,Colorista de Papel,3117,31,3
+311710,Colorista Textil,3117,31,3
+311715,Preparador de Tintas,3117,31,3
+311720,Preparador de Tintas (Fabrica de Tecidos),3117,31,3
+311725,Tingidor de Couros e Peles,3117,31,3
+312105,Tecnico de Obras Civis,3121,31,3
+312205,Tecnico de Estradas,3122,31,3
+312210,Tecnico de Saneamento,3122,31,3
+312305,Tecnico em Agrimensura,3123,31,3
+312310,Tecnico em Geodesia e Cartografia,3123,31,3
+312315,Tecnico em Hidrografia,3123,31,3
+312320,Topografo,3123,31,3
+313105,Eletrotecnico,3131,31,3
+313110,Eletrotecnico (Producao de Energia),3131,31,3
+313115,"Eletrotenico na Fabricacao, Montagem e Instalacao de Maquinas e Equipamentos",3131,31,3
+313120,Tecnico de Manutencao Eletrica,3131,31,3
+313125,Tecnico de Manutencao Eletrica de Maquina,3131,31,3
+313130,Tecnico Eletricista,3131,31,3
+313205,Tecnico de Manutencao Eletronica,3132,31,3
+313210,Tecnico de Manutencao Eletronica (Circuitos de Maquinas com Comando Numerico),3132,31,3
+313215,Tecnico Eletronico,3132,31,3
+313220,Tecnico em Manutencao de Equipamentos de Informatica,3132,31,3
+313305,Tecnico de Comunicacao de Dados,3133,31,3
+313310,Tecnico de Rede (Telecomunicacoes),3133,31,3
+313315,Tecnico de Telecomunicacoes (Telefonia),3133,31,3
+313320,Tecnico de Transmissao (Telecomunicacoes),3133,31,3
+313405,Tecnico em Calibracao,3134,31,3
+313410,Tecnico em Instrumentacao,3134,31,3
+313415,"Encarregado de Manutencao de Instrumentos de Controle, Medicao e Similares",3134,31,3
+313505,Tecnico em Fotonica,3135,31,3
+314105,Tecnico em Mecanica de Precisao,3141,31,3
+314110,Tecnico Mecanico,3141,31,3
+314115,"Tecnico Mecanico (Calefacao, Ventilacao e Refrigeracao)",3141,31,3
+314120,Tecnico Mecanico (Maquinas),3141,31,3
+314125,Tecnico Mecanico (Motores),3141,31,3
+314205,Tecnico Mecanico na Fabricacao de Ferramentas,3142,31,3
+314210,Tecnico Mecanico na Manutencao de Ferramentas,3142,31,3
+314305,Tecnico em Automobilistica,3143,31,3
+314310,Tecnico Mecanico (Aeronaves),3143,31,3
+314315,Tecnico Mecanico (Embarcacoes),3143,31,3
+314405,Tecnico de Manutencao de Sistemas e Instrumentos,3144,31,3
+314410,Tecnico em Manutencao de Maquinas,3144,31,3
+314605,Inspetor de Soldagem,3146,31,3
+314610,Tecnico em Caldeiraria,3146,31,3
+314615,Tecnico em Estruturas Metalicas,3146,31,3
+314620,Tecnico em Soldagem,3146,31,3
+314625,Tecnologo em Soldagem,3146,31,3
+314705,Tecnico de Acabamento em Siderurgia,3147,31,3
+314710,Tecnico de Aciaria em Siderurgia,3147,31,3
+314715,Tecnico de Fundicao em Siderurgia,3147,31,3
+314720,Tecnico de Laminacao em Siderurgia,3147,31,3
+314725,Tecnico de Reducao na Siderurgia (Primeira Fusao),3147,31,3
+314730,Tecnico de Refratario em Siderurgia,3147,31,3
+314805,Inspetor De Equipamentos,3148,31,3
+314810,Inspetor De Fabricação,3148,31,3
+314815,Inspetor De Ensaios Não Destrutivos,3148,31,3
+314825,Inspetor De Dutos,3148,31,3
+314830,Inspetor De Controle Dimensional,3148,31,3
+314835,Inspetor De Pintura,3148,31,3
+314840,Inspetor De Manutenção,3148,31,3
+314845,Inspetor De Soldagem,3148,31,3
+316105,Tecnico em Geofisica,3161,31,3
+316110,Tecnico em Geologia,3161,31,3
+316115,Tecnico em Geoquimica,3161,31,3
+316120,Tecnico em Geotecnia,3161,31,3
+316305,Tecnico de Mineracao,3163,31,3
+316310,Tecnico de Mineracao (Oleo e Petroleo),3163,31,3
+316315,Tecnico em Processamento Mineral (Exceto Petroleo),3163,31,3
+316320,Tecnico em Pesquisa Mineral,3163,31,3
+316325,Tecnico de Producao em Refino de Petroleo,3163,31,3
+316330,Tecnico em Planejamento de Lavra de Minas,3163,31,3
+316335,Desincrustador (Pocos de Petroleo),3163,31,3
+316340,Cimentador (Pocos de Petroleo),3163,31,3
+317105,Programador de Internet,3171,31,3
+317110,Programador de Sistemas de Informacao,3171,31,3
+317115,Programador de Maquinas - Ferramenta com Comando Numerico,3171,31,3
+317120,Programador de Multimidia,3171,31,3
+317205,Operador de Computador (Inclusive Microcomputador),3172,31,3
+317210,Tecnico de Apoio ao Usuario de Informatica (Helpdesk),3172,31,3
+318005,Desenhista Tecnico,3180,31,3
+318010,Desenhista Copista,3180,31,3
+318015,Desenhista Detalhista,3180,31,3
+318105,Desenhista Tecnico (Arquitetura),3181,31,3
+318110,Desenhista Tecnico (Cartografia),3181,31,3
+318115,Desenhista Tecnico (Construcao Civil),3181,31,3
+318120,Desenhista Tecnico (Instalacoes Hidrossanitarias),3181,31,3
+318205,Desenhista Tecnico Mecanico,3182,31,3
+318210,Desenhista Tecnico Aeronautico,3182,31,3
+318215,Desenhista Tecnico Naval,3182,31,3
+318305,Desenhista Tecnico (Eletricidade e Eletronica),3183,31,3
+318310,"Desenhista Tecnico (Calefacao, Ventilacao e Refrigeracao)",3183,31,3
+318405,Desenhista Tecnico (Artes Graficas),3184,31,3
+318410,Desenhista Tecnico (Ilustracoes Artisticas),3184,31,3
+318415,Desenhista Tecnico (Ilustracoes Tecnicas),3184,31,3
+318420,Desenhista Tecnico (Industria Textil),3184,31,3
+318425,Desenhista Tecnico (Mobiliario),3184,31,3
+318430,"Desenhista Tecnico de Embalagens, Maquetes e Leiautes",3184,31,3
+318505,Desenhista Projetista de Arquitetura,3185,31,3
+318510,Desenhista Projetista de Construcao Civil,3185,31,3
+318605,Desenhista Projetista de Maquinas,3186,31,3
+318610,Desenhista Projetista Mecanico,3186,31,3
+318705,Desenhista Projetista de Eletricidade,3187,31,3
+318710,Desenhista Projetista Eletronico,3187,31,3
+318805,Projetista de Moveis,3188,31,3
+318810,Modelista de Roupas,3188,31,3
+318815,Modelista de Calcados,3188,31,3
+319105,Tecnico em Calcados e Artefatos de Couro,3191,31,3
+319110,Tecnico em Confeccoes do Vestuario,3191,31,3
+319205,Tecnico do Mobiliario,3192,31,3
+320105,Tecnico em Bioterismo,3201,32,3
+320110,Tecnico em Histologia,3201,32,3
+321105,Tecnico Agricola,3211,32,3
+321110,Tecnico Agropecuario,3211,32,3
+321205,Tecnico em Madeira,3212,32,3
+321210,Tecnico Florestal,3212,32,3
+321305,Tecnico em Piscicultura,3213,32,3
+321310,Tecnico em Carcinicultura,3213,32,3
+321315,Tecnico em Mitilicultura,3213,32,3
+321320,Tecnico em Ranicultura,3213,32,3
+322105,Tecnico em Acupuntura,3221,32,3
+322110,Podologo,3221,32,3
+322115,Tecnico em Quiropraxia,3221,32,3
+322120,Massoterapeuta,3221,32,3
+322125,Terapeuta Holístico,3221,32,3
+322130,Esteticista,3221,32,3
+322135,Doula,3221,32,3
+322205,Tecnico de Enfermagem,3222,32,3
+322210,Tecnico de Enfermagem de Terapia Intensiva,3222,32,3
+322215,Tecnico de Enfermagem do Trabalho,3222,32,3
+322220,Tecnico de Enfermagem Psiquiatrica,3222,32,3
+322225,Instrumentador Cirurgico,3222,32,3
+322230,Auxiliar de Enfermagem,3222,32,3
+322235,Auxiliar de Enfermagem do Trabalho,3222,32,3
+322240,Auxiliar de Saude (Navegacao Maritima),3222,32,3
+322245,Técnico de Enfermagem da Estratégia de Saúde da Família,3222,32,3
+322250,Auxiliar de Enfermagem da Estratégia de Saúde da Família,3222,32,3
+322255,Técnico Em Agente Comunitário De Saúde,3222,32,3
+322305,Tecnico em Optica e Optometria,3223,32,3
+322310,Tecnico em Optometria,3223,32,3
+322405,Tecnico em Saude Bucal,3224,32,3
+322410,Protetico Dentario,3224,32,3
+322415,Auxiliar em Saude Bucal,3224,32,3
+322420,Auxiliar de Protese Dentaria,3224,32,3
+322425,Técnico em Saúde Bucal da Estratégia de Saúde da Família,3224,32,3
+322430,Auxiliar em Saúde Bucal da Estratégia de Saúde da Família,3224,32,3
+322505,Tecnico de Ortopedia,3225,32,3
+322605,Tecnico de Imobilizacao Ortopedica,3226,32,3
+323105,Tecnico em Pecuaria,3231,32,3
+324105,Tecnico em Metodos Eletrograficos em Encefalografia,3241,32,3
+324110,Tecnico em Metodos Graficos em Cardiologia,3241,32,3
+324115,Tecnico em Radiologia e Imagenologia,3241,32,3
+324120,Técnólogo em Radiologia,3241,32,3
+324125,Tecnologo Oftalmico,3241,32,3
+324130,Tecnico em Espirometria,3241,32,3
+324135,Técnico Em Polissonografia,3241,32,3
+324205,Tecnico em Patologia Clinica,3242,32,3
+324210,Auxiliar Tecnico em Patologia Clinica,3242,32,3
+324215,Citotécnico,3242,32,3
+324220,Tecnico em Hemoterapia,3242,32,3
+325005,Enologo,3250,32,3
+325010,Aromista,3250,32,3
+325015,Perfumista,3250,32,3
+325105,Auxiliar Tecnico em Laboratorio de Farmacia,3251,32,3
+325110,Tecnico em Laboratorio de Farmacia,3251,32,3
+325115,Técnico em Farmácia,3251,32,3
+325205,Tecnico de Alimentos,3252,32,3
+325210,Técnico em Nutrição e Dietética,3252,32,3
+325305,Tecnico em Biotecnologia,3253,32,3
+325310,Tecnico em Imunobiologicos,3253,32,3
+328105,Embalsamador,3281,32,3
+328110,Taxidermista,3281,32,3
+331105,Professor de Nivel Medio na Educacao Infantil,3311,33,3
+331110,Auxiliar de Desenvolvimento Infantil,3311,33,3
+331205,Professor de Nivel Medio no Ensino Fundamental,3312,33,3
+331305,Professor de Nivel Medio no Ensino Profissionalizante,3313,33,3
+332105,Professor Leigo no Ensino Fundamental,3321,33,3
+332205,Professor Pratico no Ensino Profissionalizante,3322,33,3
+333105,Instrutor de Auto-Escola,3331,33,3
+333110,Instrutor de Cursos Livres,3331,33,3
+333115,Professores de Cursos Livres,3331,33,3
+334105,Inspetor de Alunos de Escola Privada,3341,33,3
+334110,Inspetor de Alunos de Escola Publica,3341,33,3
+334115,Monitor de Transporte Escolar,3341,33,3
+341105,Piloto Comercial (Exceto Linhas Aereas),3411,34,3
+341110,Piloto Comercial de Helicoptero (Exceto Linhas Aereas),3411,34,3
+341115,Mecanico de Voo,3411,34,3
+341120,Piloto Agricola,3411,34,3
+341205,Contramestre de Cabotagem,3412,34,3
+341210,Mestre de Cabotagem,3412,34,3
+341215,Mestre Fluvial,3412,34,3
+341220,Patrao de Pesca de Alto-Mar,3412,34,3
+341225,Patrao de Pesca na Navegacao Interior,3412,34,3
+341230,Piloto Fluvial,3412,34,3
+341235,Tecnico em Sinalizacao Nautica,3412,34,3
+341240,Tecnico em Manobras em Equipamentos de Conves,3412,34,3
+341245,Tecnico em Sinais Navais,3412,34,3
+341250,Auxiliar Tecnico de Sinalizacao Nautica,3412,34,3
+341305,Condutor Maquinista Fluvial,3413,34,3
+341310,Condutor Maquinista Maritimo,3413,34,3
+341315,Eletricista de Bordo,3413,34,3
+341320,Condutor de Maquinas (Bombeador),3413,34,3
+341325,Condutor de Maquinas (Mecânico),3413,34,3
+342105,Analista de Transporte em Comercio Exterior,3421,34,3
+342110,Operador de Transporte Multimodal,3421,34,3
+342115,Controlador de Servicos de Maquinas e Veiculos,3421,34,3
+342120,Afretador,3421,34,3
+342125,Tecnólogo em Logistica de Transporte,3421,34,3
+342205,Ajudante de Despachante Aduaneiro,3422,34,3
+342210,Despachante Aduaneiro,3422,34,3
+342215,Analista de Desembaraco Aduaneiro,3422,34,3
+342305,Chefe de Servico de Transporte Rodoviario (Passageiros e Cargas),3423,34,3
+342310,Inspetor de Servicos de Transportes Rodoviarios (Passageiros e Cargas),3423,34,3
+342315,Supervisor de Carga e Descarga,3423,34,3
+342405,Agente de Estacao (Ferrovia e Metro),3424,34,3
+342410,Operador de Centro de Controle (Ferrovia e Metro),3424,34,3
+342505,Controlador de Trafego Aereo,3425,34,3
+342510,Despachante Operacional de Voo,3425,34,3
+342515,Fiscal de Aviacao Civil (Fac),3425,34,3
+342520,Gerente da Administracao de Aeroportos,3425,34,3
+342525,Gerente de Empresa Aerea em Aeroportos,3425,34,3
+342530,Inspetor de Aviacao Civil,3425,34,3
+342535,Operador de Atendimento Aeroviario,3425,34,3
+342540,Supervisor da Administracao de Aeroportos,3425,34,3
+342545,Supervisor de Empresa Aerea em Aeroportos,3425,34,3
+342550,Agente de Protecao de Aviacao Civil,3425,34,3
+342555,Fiscal De Pista De Aeroporto,3425,34,3
+342560,Operador De Rampa ( Transporte Aéreo),3425,34,3
+342605,Chefe de Estacao Portuaria,3426,34,3
+342610,Supervisor de Operacoes Portuarias,3426,34,3
+351105,Tecnico de Contabilidade,3511,35,3
+351110,Chefe de Contabilidade (Tecnico),3511,35,3
+351115,Consultor Contabil (Tecnico),3511,35,3
+351305,Tecnico em Administracao,3513,35,3
+351310,Tecnico em Administracao de Comercio Exterior,3513,35,3
+351315,Agente de Recrutamento e Selecao,3513,35,3
+351405,Escrevente,3514,35,3
+351410,Escrivao Judicial,3514,35,3
+351415,Escrivao Extra - Judicial,3514,35,3
+351420,Escrivao de Policia,3514,35,3
+351425,Oficial de Justica,3514,35,3
+351430,Auxiliar de Servicos Juridicos,3514,35,3
+351435,Mediador De Conflitos,3514,35,3
+351440,Árbitro Extrajudicial,3514,35,3
+351505,Tecnico em Secretariado,3515,35,3
+351510,Taquigrafo,3515,35,3
+351515,Estenotipista,3515,35,3
+351605,Tecnico em Seguranca no Trabalho,3516,35,3
+351610,Técnico em Higiene Ocupacional,3516,35,3
+351705,Analista de Seguros (Tecnico),3517,35,3
+351710,Analista de Sinistros,3517,35,3
+351715,Assistente Comercial de Seguros,3517,35,3
+351720,Assistente Tecnico de Seguros,3517,35,3
+351725,Inspetor de Risco,3517,35,3
+351730,Inspetor de Sinistros,3517,35,3
+351735,Tecnico de Resseguros,3517,35,3
+351740,Tecnico de Seguros,3517,35,3
+351805,Detetive Profissional,3518,35,3
+351810,Investigador de Policia,3518,35,3
+351815,Papiloscopista Policial,3518,35,3
+351905,Agente de Inteligencia,3519,35,3
+351910,Agente Tecnico de Inteligencia,3519,35,3
+352205,Agente de Defesa Ambiental,3522,35,3
+352210,Agente de Saude Publica,3522,35,3
+352305,Metrologista,3523,35,3
+352310,Agente Fiscal de Qualidade,3523,35,3
+352315,Agente Fiscal Metrologico,3523,35,3
+352320,Agente Fiscal Textil,3523,35,3
+352405,Agente de Direitos Autorais,3524,35,3
+352410,Avaliador de Produtos do Meio de Comunicacao,3524,35,3
+352415,Ouvidor (Ombudsman) do Meio de Comunicacao,3524,35,3
+352420,Tecnico em Direitos Autorais,3524,35,3
+353205,Tecnico de Operacoes e Servicos Bancarios - Cambio,3532,35,3
+353210,Tecnico de Operacoes e Servicos Bancarios - Credito Imobiliario,3532,35,3
+353215,Tecnico de Operacoes e Servicos Bancarios - Credito Rural,3532,35,3
+353220,Tecnico de Operacoes e Servicos Bancarios - Leasing,3532,35,3
+353225,Tecnico de Operacoes e Servicos Bancarios - Renda Fixa e Variavel,3532,35,3
+353230,Tesoureiro de Banco,3532,35,3
+353235,Chefe de Servicos Bancarios,3532,35,3
+354110,Agenciador de Propaganda,3541,35,3
+354120,Agente de Vendas de Servicos,3541,35,3
+354125,Assistente de Vendas,3541,35,3
+354130,Promotor de Vendas Especializado,3541,35,3
+354135,Tecnico de Vendas,3541,35,3
+354140,Tecnico em Atendimento e Vendas,3541,35,3
+354145,Vendedor Pracista,3541,35,3
+354150,Propagandista de Produtos Famaceuticos,3541,35,3
+354205,Comprador,3542,35,3
+354210,Supervisor de Compras,3542,35,3
+354305,Analista de Exportacao e Importacao,3543,35,3
+354405,Leiloeiro,3544,35,3
+354410,Avaliador de Imoveis,3544,35,3
+354415,Avaliador de Bens Moveis,3544,35,3
+354505,Corretor de Seguros,3545,35,3
+354605,Corretor de Imoveis,3546,35,3
+354610,Corretor De Grãos,3546,35,3
+354705,Representante Comercial Autonomo,3547,35,3
+354805,Tecnico em Turismo,3548,35,3
+354810,Operador de Turismo,3548,35,3
+354815,Agente de Viagem,3548,35,3
+354820,Organizador de Evento,3548,35,3
+354825,Cerimonialista,3548,35,3
+371105,Auxiliar de Biblioteca,3711,37,3
+371110,Tecnico em Biblioteconomia,3711,37,3
+371205,Colecionador de Selos e Moedas,3712,37,3
+371210,Tecnico em Museologia,3712,37,3
+371305,Tecnico em Programacao Visual,3713,37,3
+371310,Tecnico Grafico,3713,37,3
+371405,Recreador de Acantonamento,3714,37,3
+371410,Recreador,3714,37,3
+372105,Diretor de Fotografia,3721,37,3
+372110,Iluminador (Televisao),3721,37,3
+372115,Operador de Camera de Televisao,3721,37,3
+372205,Operador de Rede de Teleprocessamento,3722,37,3
+372210,Radiotelegrafista,3722,37,3
+373105,Operador de Audio de Continuidade (Radio),3731,37,3
+373110,Operador de Central de Radio,3731,37,3
+373115,Operador de Externa (Radio),3731,37,3
+373120,Operador de Gravacao de Radio,3731,37,3
+373125,Operador de Transmissor de Radio,3731,37,3
+373130,Tecnico de Sistemas Audiovisuais,3731,37,3
+373135,Operador de Controle Mestre,3731,37,3
+373140,Coordenador de Programacao,3731,37,3
+373145,Assistente de Operacoes Audiovisuais,3731,37,3
+373205,Tecnico em Operacao de Equipamentos de Producao para Televisao  e Produtoras de Video,3732,37,3
+373210,Tecnico em Operacao de Equipamento de Exibicao de Televisao,3732,37,3
+373215,Tecnico em Operacao de Equipamentos de Transmissao/Recepcao de Televisao,3732,37,3
+373220,Supervisor Tecnico Operacional de Sistemas de Televisao e Produtoras de Video,3732,37,3
+373225,Supervisor de Operacoes (Midias Audiovisuais),3732,37,3
+373230,Supervisor Tecnico (Midias Audiovisuais),3732,37,3
+374105,Tecnico em Gravacao de Audio,3741,37,3
+374110,Tecnico em Instalacao de Equipamentos de Audio,3741,37,3
+374115,Tecnico em Masterizacao de Audio,3741,37,3
+374120,Projetista de Som,3741,37,3
+374125,Tecnico em Sonorizacao,3741,37,3
+374130,Tecnico em Mixagem de Audio,3741,37,3
+374135,Projetista de Sistemas de Audio,3741,37,3
+374140,Microfonista,3741,37,3
+374145,Dj (Disc Jockey),3741,37,3
+374150,Sonoplasta,3741,37,3
+374155,Analista Musical,3741,37,3
+374205,"Cenotecnico (Cinema, Video, Televisao, Teatro e Espetaculos)",3742,37,3
+374210,Maquinista de Cinema e Video,3742,37,3
+374215,Maquinista de Teatro e Espetaculos,3742,37,3
+374305,Operador de Projetor Cinematografico,3743,37,3
+374310,Operador-Mantenedor de Projetor Cinematografico,3743,37,3
+374405,Editor de Tv  e Video,3744,37,3
+374410,Finalizador de Filmes,3744,37,3
+374415,Finalizador de Video,3744,37,3
+374420,Montador de Filmes,3744,37,3
+374425,Diretor de Imagens (Tv),3744,37,3
+375105,Designer de Interiores,3751,37,3
+375110,Designer de Vitrines,3751,37,3
+375115,Visual Merchandiser,3751,37,3
+375120,Decorador de Eventos,3751,37,3
+375125,Produtor De Moda,3751,37,3
+375130,Profissional De Organização (Personal Organizer),3751,37,3
+376105,Dancarino Tradicional,3761,37,3
+376110,Dancarino Popular,3761,37,3
+376205,Acrobata,3762,37,3
+376210,Artista Aereo,3762,37,3
+376215,Artista de Circo (Outros),3762,37,3
+376220,Contorcionista,3762,37,3
+376225,Domador de Animais (Circense),3762,37,3
+376230,Equilibrista,3762,37,3
+376235,Magico,3762,37,3
+376240,Malabarista,3762,37,3
+376245,Palhaco,3762,37,3
+376250,Titeriteiro,3762,37,3
+376255,Trapezista,3762,37,3
+376305,Apresentador de Eventos,3763,37,3
+376310,Apresentador de Festas Populares,3763,37,3
+376315,Apresentador de Programas de Radio,3763,37,3
+376320,Apresentador de Programas de Televisao,3763,37,3
+376325,Apresentador de Circo,3763,37,3
+376330,Mestre de Cerimonias,3763,37,3
+376405,Modelo Artistico,3764,37,3
+376410,Modelo de Modas,3764,37,3
+376415,Modelo Publicitario,3764,37,3
+377105,Atleta Profissional (Outras Modalidades),3771,37,3
+377110,Atleta Profissional de Futebol,3771,37,3
+377115,Atleta Profissional de Golfe,3771,37,3
+377120,Atleta Profissional de Luta,3771,37,3
+377125,Atleta Profissional de Tenis,3771,37,3
+377130,Joquei,3771,37,3
+377135,Piloto de Competicao Automobilistica,3771,37,3
+377140,Profissional de Atletismo,3771,37,3
+377145,Pugilista,3771,37,3
+377205,Arbitro Desportivo,3772,37,3
+377210,Arbitro de Atletismo,3772,37,3
+377215,Arbitro de Basquete,3772,37,3
+377220,Arbitro de Futebol,3772,37,3
+377225,Arbitro de Futebol de Salao,3772,37,3
+377230,Arbitro de Judo,3772,37,3
+377235,Arbitro de Karate,3772,37,3
+377240,Arbitro de Polo Aquatico,3772,37,3
+377245,Arbitro de Volei,3772,37,3
+391105,Cronoanalista,3911,39,3
+391110,Cronometrista,3911,39,3
+391115,Controlador de Entrada e Saida,3911,39,3
+391120,Planejista,3911,39,3
+391125,Tecnico de Planejamento de Producao,3911,39,3
+391130,Tecnico de Planejamento e Programacao da Manutencao,3911,39,3
+391135,Tecnico de Materia-Prima e Material,3911,39,3
+391140,Analista De Manutenção (Equipamentos Aéreos),3911,39,3
+391145,Analista De Planejamento De Manutenção,3911,39,3
+391205,Inspetor de Qualidade,3912,39,3
+391210,Tecnico de Garantia da Qualidade,3912,39,3
+391215,Operador de Inspecao de Qualidade,3912,39,3
+391220,Tecnico de Painel de Controle,3912,39,3
+391225,Escolhedor de Papel,3912,39,3
+391230,Tecnico Operacional de Servicos de Correios,3912,39,3
+395105,Tecnico de Apoio em Pesquisa e Desenvolvimento (Exceto Agropecuario e Florestal),3951,39,3
+395110,Tecnico de Apoio em Pesquisa e Desenvolvimento Agropecuario Florestal,3951,39,3
+410105,Supervisor Administrativo,4101,41,4
+410205,Supervisor de Almoxarifado,4102,41,4
+410210,Supervisor de Cambio,4102,41,4
+410215,Supervisor de Contas a Pagar,4102,41,4
+410220,Supervisor de Controle Patrimonial,4102,41,4
+410225,Supervisor de Credito e Cobranca,4102,41,4
+410230,Supervisor de Orcamento,4102,41,4
+410235,Supervisor de Tesouraria,4102,41,4
+410240,Supervisor de Logistica,4102,41,4
+411005,"Auxiliar de Escritorio, em Geral",4110,41,4
+411010,Assistente Administrativo,4110,41,4
+411015,Atendente de Judiciario,4110,41,4
+411020,Auxiliar de Judiciario,4110,41,4
+411025,Auxiliar de Cartorio,4110,41,4
+411030,Auxiliar de Pessoal,4110,41,4
+411035,Auxiliar de Estatistica,4110,41,4
+411040,Auxiliar de Seguros,4110,41,4
+411045,Auxiliar de Servicos de Importacao e Exportacao,4110,41,4
+411050,Agente de Microcrédito,4110,41,4
+411055,Captador De Recursos,4110,41,4
+412105,Datilografo,4121,41,4
+412110,Digitador,4121,41,4
+412115,Operador de Mensagens de Telecomunicacoes (Correios),4121,41,4
+412120,Supervisor de Digitacao e Operacao,4121,41,4
+412205,Continuo,4122,41,4
+413105,Analista de Folha de Pagamento,4131,41,4
+413110,Auxiliar de Contabilidade,4131,41,4
+413115,Auxiliar de Faturamento,4131,41,4
+413205,Atendente de Agencia,4132,41,4
+413210,Caixa de Banco,4132,41,4
+413215,Compensador de Banco,4132,41,4
+413220,Conferente de Servicos Bancarios,4132,41,4
+413225,Escriturario de Banco,4132,41,4
+413230,Operador de Cobranca Bancaria,4132,41,4
+414105,Almoxarife,4141,41,4
+414110,Armazenista,4141,41,4
+414115,Balanceiro,4141,41,4
+414120,Conferente Mercadoria (Exceto Carga e Descarga),4141,41,4
+414125,Estoquista,4141,41,4
+414135,Expedidor de Mercadorias,4141,41,4
+414140,Auxiliar de Logistica,4141,41,4
+414205,Apontador de Mao-De-Obra,4142,41,4
+414210,Apontador de Producao,4142,41,4
+414215,Conferente de Carga e Descarga,4142,41,4
+415105,Arquivista de Documentos,4151,41,4
+415115,Codificador de Dados,4151,41,4
+415120,Fitotecario,4151,41,4
+415125,Kardexista,4151,41,4
+415130,Operador de Maquina Copiadora (Exceto Operador de Grafica Rapida),4151,41,4
+415205,Carteiro,4152,41,4
+415210,Operador de Triagem e Transbordo,4152,41,4
+415215,Entregador de Publicacoes,4152,41,4
+415305,Registrador de Cancer,4153,41,4
+415310,Analista De Informação Em Saúde,4153,41,4
+420105,Supervisor de Caixas e Bilheteiros (Exceto Caixa de Banco),4201,42,4
+420110,Supervisor de Cobranca,4201,42,4
+420115,Supervisor de Coletadores de Apostas e de Jogos,4201,42,4
+420120,Supervisor de Entrevistadores e Recenseadores,4201,42,4
+420125,Supervisor de Recepcionistas,4201,42,4
+420130,Supervisor de Telefonistas,4201,42,4
+420135,Supervisor de Telemarketing e Atendimento,4201,42,4
+421105,Atendente Comercial (Agencia Postal),4211,42,4
+421110,Bilheteiro de Transportes Coletivos,4211,42,4
+421115,Bilheteiro no Servico de Diversoes,4211,42,4
+421120,Emissor de Passagens,4211,42,4
+421125,Operador de Caixa,4211,42,4
+421205,Recebedor de Apostas (Loteria),4212,42,4
+421210,Recebedor de Apostas (Turfe),4212,42,4
+421305,Cobrador Externo,4213,42,4
+421310,Cobrador Interno,4213,42,4
+421315,Localizador (Cobrador),4213,42,4
+422105,"Recepcionista, em Geral",4221,42,4
+422110,Recepcionista de Consultorio Medico ou Dentario,4221,42,4
+422115,Recepcionista de Seguro Saude,4221,42,4
+422120,Recepcionista de Hotel,4221,42,4
+422125,Recepcionista de Banco,4221,42,4
+422130,Concierge,4221,42,4
+422205,Telefonista,4222,42,4
+422210,Teleoperador,4222,42,4
+422215,Monitor de Teleatendimento,4222,42,4
+422220,Operador de Radio-Chamada,4222,42,4
+422305,Operador de Telemarketing Ativo,4223,42,4
+422310,Operador de Telemarketing Ativo e Receptivo,4223,42,4
+422315,Operador de Telemarketing Receptivo,4223,42,4
+422320,Operador de Telemarketing Tecnico,4223,42,4
+422330,Teleatendente De Emergência,4223,42,4
+422335,Monitor De Teleatendimento,4223,42,4
+423105,Despachante Documentalista,4231,42,4
+423110,Despachante de Trânsito,4231,42,4
+424105,Entrevistador Censitario e de Pesquisas Amostrais,4241,42,4
+424110,Entrevistador de Pesquisa de Opiniao e Midia,4241,42,4
+424115,Entrevistador de Pesquisas de Mercado,4241,42,4
+424120,Entrevistador de Precos,4241,42,4
+424125,Escriturario  em  Estatistica,4241,42,4
+424130,Entrevistador Social,4241,42,4
+424205,"Coordenador de Provas (Concurso, Avaliacao, Exame)",4242,42,4
+424210,"Aplicador de Provas (Concurso, Avaliacao,Exame)",4242,42,4
+510105,Supervisor de Transportes,5101,51,5
+510110,Administrador de Edificios,5101,51,5
+510115,Supervisor de Andar,5101,51,5
+510120,Chefe de Portaria de Hotel,5101,51,5
+510125,Chefe de Cozinha,5101,51,5
+510130,Chefe de Bar,5101,51,5
+510135,Maître,5101,51,5
+510205,Supervisor de Lavanderia,5102,51,5
+510305,Supervisor de Bombeiros,5103,51,5
+510310,Supervisor de Vigilantes,5103,51,5
+511105,Comissario de Voo,5111,51,5
+511110,Comissario de Trem,5111,51,5
+511115,Taifeiro (Exceto Militares),5111,51,5
+511205,Fiscal de Transportes Coletivos (Exceto Trem),5112,51,5
+511210,Despachante de Transportes Coletivos (Exceto Trem),5112,51,5
+511215,Cobrador de Transportes Coletivos (Exceto Trem),5112,51,5
+511220,"Bilheteiro (Estacoes de Metro, Ferroviarias e Assemelhadas)",5112,51,5
+511405,Guia de Turismo,5114,51,5
+511505,Condutor de Turismo de Aventura,5115,51,5
+511510,Condutor de Turismo de Pesca,5115,51,5
+512105,Empregado  Domestico  nos Servicos Gerais,5121,51,5
+512110,Empregado Domestico  Arrumador,5121,51,5
+512115,Empregado Domestico  Faxineiro,5121,51,5
+512120,Empregado Domestico Diarista,5121,51,5
+513105,Mordomo de Residencia,5131,51,5
+513110,Mordomo de Hotelaria,5131,51,5
+513115,Governanta de Hotelaria,5131,51,5
+513205,Cozinheiro Geral,5132,51,5
+513210,Cozinheiro do Servico Domestico,5132,51,5
+513215,Cozinheiro Industrial,5132,51,5
+513220,Cozinheiro de Hospital,5132,51,5
+513225,Cozinheiro de Embarcacoes,5132,51,5
+513305,Camareira de Teatro,5133,51,5
+513310,Camareira de Televisao,5133,51,5
+513315,Camareiro  de Hotel,5133,51,5
+513320,Camareiro de Embarcacoes,5133,51,5
+513325,Guarda-Roupeira de Cinema,5133,51,5
+513405,Garcom,5134,51,5
+513410,Garcom (Servicos de Vinhos),5134,51,5
+513415,Cumim,5134,51,5
+513420,Barman,5134,51,5
+513425,Copeiro,5134,51,5
+513430,Copeiro de Hospital,5134,51,5
+513435,Atendente de Lanchonete,5134,51,5
+513440,Barista,5134,51,5
+513505,Auxiliar nos Serviços de Alimentação,5135,51,5
+513605,Churrasqueiro,5136,51,5
+513610,Pizzaiolo,5136,51,5
+513615,Sushiman,5136,51,5
+514105,Ascensorista,5141,51,5
+514110,Garagista,5141,51,5
+514115,Sacristao,5141,51,5
+514120,Zelador de Edificio,5141,51,5
+514205,Coletor de Lixo Domiciliar,5142,51,5
+514210,Faxineiro (Desativado em 01/2009),5142,51,5
+514215,Varredor de Rua,5142,51,5
+514220,Limpador de Vidros (Desativado em 01/2009),5142,51,5
+514225,Trabalhador de Servicos de Limpeza e Conservacao de Areas Publicas,5142,51,5
+514230,Coletor de Resíduos Sólidos de Serviços de Saúde,5142,51,5
+514305,Limpador de Vidros (Desativado em 2010),5143,51,5
+514310,Auxiliar de Manutenção Predial,5143,51,5
+514315,Limpador de Fachadas,5143,51,5
+514320,Faxineiro (Desativado em 2010),5143,51,5
+514325,Trabalhador da Manutenção de Edificações,5143,51,5
+514330,Limpador de Piscinas,5143,51,5
+515105,Agente Comunitario de Saude,5151,51,5
+515110,Atendente de Enfermagem,5151,51,5
+515115,Parteira Leiga,5151,51,5
+515120,Visitador Sanitario,5151,51,5
+515125,Agente Indígena de Saúde,5151,51,5
+515130,Agente Indígena de Saneamento,5151,51,5
+515135,Socorrista (Exceto Médicos e Enfermeiros),5151,51,5
+515140,Agente de Combate as Endemias,5151,51,5
+515205,Auxiliar de Banco de Sangue,5152,51,5
+515210,Auxiliar de Farmacia de Manipulacao,5152,51,5
+515215,Auxiliar de Laboratorio de Analises Clinicas,5152,51,5
+515220,Auxiliar de Laboratorio de Imunobiologicos,5152,51,5
+515225,Auxiliar de Producao Farmaceutica,5152,51,5
+515305,Educador Social,5153,51,5
+515310,Agente de Ação Social,5153,51,5
+515315,Monitor de Dependente Químico,5153,51,5
+515320,Conselheiro Tutelar,5153,51,5
+515325,Socioeducador,5153,51,5
+515330,Monitor de Ressocializacao Prisional,5153,51,5
+516105,Barbeiro,5161,51,5
+516110,Cabeleireiro,5161,51,5
+516115,Esteticista (Desativado em 04/2011),5161,51,5
+516120,Manicure,5161,51,5
+516125,Maquiador,5161,51,5
+516130,Maquiador de Caracterizacao,5161,51,5
+516135,Massagista,5161,51,5
+516140,Pedicure,5161,51,5
+516205,Baba,5162,51,5
+516210,Cuidador de Idosos,5162,51,5
+516215,Mae Social,5162,51,5
+516220,Cuidador em Saúde,5162,51,5
+516305,"Lavadeiro, em Geral",5163,51,5
+516310,Lavador de Roupas  a Maquina,5163,51,5
+516315,Lavador de Artefatos de Tapecaria,5163,51,5
+516320,"Limpador a Seco, À Maquina",5163,51,5
+516325,Passador de Roupas em Geral,5163,51,5
+516330,Tingidor de Roupas,5163,51,5
+516335,Conferente-Expedidor de Roupas (Lavanderias),5163,51,5
+516340,Atendente de Lavanderia,5163,51,5
+516345,Auxiliar de Lavanderia,5163,51,5
+516405,Lavador de Roupas,5164,51,5
+516410,"Limpador de Roupas a Seco, À Mao",5164,51,5
+516415,"Passador de Roupas, À Mao",5164,51,5
+516505,Agente Funerario,5165,51,5
+516605,Operador de Forno (Servicos Funerarios),5166,51,5
+516610,Sepultador,5166,51,5
+516705,Astrologo,5167,51,5
+516710,Numerologo,5167,51,5
+516805,Esoterico,5168,51,5
+516810,Paranormal,5168,51,5
+517105,Bombeiro de Aerodromo,5171,51,5
+517110,Bombeiro Civil,5171,51,5
+517115,Salva-Vidas,5171,51,5
+517120,Brigadista Florestal,5171,51,5
+517125,Chefe De Brigada,5171,51,5
+517205,Agente de Policia Federal,5172,51,5
+517210,Policial Rodoviario Federal,5172,51,5
+517215,Guarda-Civil Municipal,5172,51,5
+517220,Agente de Transito,5172,51,5
+517225,Policial Legislativo,5172,51,5
+517230,Policial Penal,5172,51,5
+517235,Guarda Portuário,5172,51,5
+517305,Agente de Protecao de Aeroporto,5173,51,5
+517310,Agente de Seguranca,5173,51,5
+517315,Agente de Seguranca Penitenciaria,5173,51,5
+517320,Vigia Florestal,5173,51,5
+517325,Vigia Portuario,5173,51,5
+517330,Vigilante,5173,51,5
+517335,Guarda Portuário,5173,51,5
+517405,Porteiro (Hotel),5174,51,5
+517410,Porteiro de Edificios,5174,51,5
+517415,Porteiro de Locais de Diversao,5174,51,5
+517420,Vigia,5174,51,5
+517425,Fiscal de Loja,5174,51,5
+519105,Ciclista Mensageiro,5191,51,5
+519110,Motociclista no Transporte de Documentos e Pequenos Volumes,5191,51,5
+519115,Mototaxista,5191,51,5
+519205,Catador de Material Reciclavel,5192,51,5
+519210,Selecionador de Material Reciclável,5192,51,5
+519215,Operador de Prensa de Material Reciclável,5192,51,5
+519305,Auxiliar de Veterinario,5193,51,5
+519310,Esteticista de Animais Domesticos,5193,51,5
+519315,Banhista de Animais Domesticos,5193,51,5
+519320,Tosador de Animais Domesticos,5193,51,5
+519805,Profissional do Sexo,5198,51,5
+519905,Cartazeiro,5199,51,5
+519910,Controlador de Pragas,5199,51,5
+519915,Engraxate,5199,51,5
+519920,Gandula,5199,51,5
+519925,Guardador de Veiculos,5199,51,5
+519930,"Lavador de Garrafas, Vidros e Outros Utensilios",5199,51,5
+519935,Lavador de Veiculos,5199,51,5
+519940,Leiturista,5199,51,5
+519945,Recepcionista de Casas de Espetaculos,5199,51,5
+520105,Supervisor de Vendas de Servicos,5201,52,5
+520110,Supervisor de Vendas Comercial,5201,52,5
+521105,Vendedor em Comercio Atacadista,5211,52,5
+521110,Vendedor de Comercio Varejista,5211,52,5
+521115,Promotor de Vendas,5211,52,5
+521120,Demonstrador de Mercadorias,5211,52,5
+521125,Repositor de Mercadorias,5211,52,5
+521130,Atendente de Farmacia - Balconista,5211,52,5
+521135,Frentista,5211,52,5
+521140,Atendente de Lojas e Mercados,5211,52,5
+523105,"Instalador de Cortinas e Persianas, Portas Sanfonadas e Boxe",5231,52,5
+523110,Instalador de Som e Acessorios de Veiculos,5231,52,5
+523115,Chaveiro,5231,52,5
+523120,Aplicador De Vinil Autoadesivo,5231,52,5
+523125,Estampador De Placa De Identificação Veicular (Epiv),5231,52,5
+524105,Vendedor em Domicilio,5241,52,5
+524205,Feirante,5242,52,5
+524210,Jornaleiro (Em Banca de Jornal),5242,52,5
+524215,Vendedor  Permissionario,5242,52,5
+524305,Vendedor Ambulante,5243,52,5
+524310,Pipoqueiro Ambulante,5243,52,5
+524315,Baiana De Acarajé,5243,52,5
+611005,"Produtor Agropecuario, em Geral",6110,61,6
+612005,Produtor Agricola Polivalente,6120,61,6
+612105,Produtor de Arroz,6121,61,6
+612110,Produtor de Cana-De-Acucar,6121,61,6
+612115,Produtor de Cereais de Inverno,6121,61,6
+612120,Produtor de Gramineas Forrageiras,6121,61,6
+612125,Produtor de Milho e Sorgo,6121,61,6
+612205,Produtor de Algodao,6122,61,6
+612210,Produtor de Curaua,6122,61,6
+612215,Produtor de Juta,6122,61,6
+612220,Produtor de Rami,6122,61,6
+612225,Produtor de Sisal,6122,61,6
+612305,Produtor na Olericultura de Legumes,6123,61,6
+612310,"Produtor na Olericultura de Raizes, Bulbos e Tuberculos",6123,61,6
+612315,"Produtor na Olericultura de Talos, Folhas e Flores",6123,61,6
+612320,Produtor na Olericultura de Frutos e Sementes,6123,61,6
+612405,Produtor de Flores de Corte,6124,61,6
+612410,Produtor de Flores em Vaso,6124,61,6
+612415,Produtor de Forracoes,6124,61,6
+612420,Produtor de Plantas Ornamentais,6124,61,6
+612505,Produtor de Arvores Frutiferas,6125,61,6
+612510,Produtor de Especies Frutiferas Rasteiras,6125,61,6
+612515,Produtor de Especies Frutiferas Trepadeiras,6125,61,6
+612605,Cafeicultor,6126,61,6
+612610,Produtor de Cacau,6126,61,6
+612615,Produtor de Erva-Mate,6126,61,6
+612620,Produtor de Fumo,6126,61,6
+612625,Produtor de Guarana,6126,61,6
+612705,Produtor da Cultura de Amendoim,6127,61,6
+612710,Produtor da Cultura de Canola,6127,61,6
+612715,Produtor da Cultura de Coco-Da-Baia,6127,61,6
+612720,Produtor da Cultura de Dende,6127,61,6
+612725,Produtor da Cultura de Girassol,6127,61,6
+612730,Produtor da Cultura de Linho,6127,61,6
+612735,Produtor da Cultura de Mamona,6127,61,6
+612740,Produtor da Cultura de Soja,6127,61,6
+612805,Produtor de Especiarias,6128,61,6
+612810,Produtor de Plantas Aromaticas e Medicinais,6128,61,6
+613005,Criador em Pecuaria Polivalente,6130,61,6
+613010,Criador de Animais Domesticos,6130,61,6
+613105,Criador de Asininos e Muares,6131,61,6
+613110,Criador de Bovinos (Corte),6131,61,6
+613115,Criador de Bovinos (Leite),6131,61,6
+613120,Criador de Bubalinos (Corte),6131,61,6
+613125,Criador de Bubalinos (Leite),6131,61,6
+613130,Criador de Equinos,6131,61,6
+613205,Criador de Caprinos,6132,61,6
+613210,Criador de Ovinos,6132,61,6
+613215,Criador de Suinos,6132,61,6
+613305,Avicultor,6133,61,6
+613310,Cunicultor,6133,61,6
+613405,Apicultor,6134,61,6
+613410,Criador de Animais Produtores de Veneno,6134,61,6
+613415,Minhocultor,6134,61,6
+613420,Sericultor,6134,61,6
+620105,Supervisor de Exploracao Agricola,6201,62,6
+620110,Supervisor de Exploracao Agropecuaria,6201,62,6
+620115,Supervisor de Exploracao Pecuaria,6201,62,6
+621005,Trabalhador Agropecuario em Geral,6210,62,6
+622005,Caseiro (Agricultura),6220,62,6
+622010,Jardineiro,6220,62,6
+622015,Trabalhador na Producao de Mudas e Sementes,6220,62,6
+622020,Trabalhador Volante da Agricultura,6220,62,6
+622105,Trabalhador da Cultura de Arroz,6221,62,6
+622110,Trabalhador da Cultura de Cana-De-Acucar,6221,62,6
+622115,Trabalhador da Cultura de Milho e Sorgo,6221,62,6
+622120,"Trabalhador da Cultura de Trigo, Aveia, Cevada e Triticale",6221,62,6
+622205,Trabalhador da Cultura de Algodao,6222,62,6
+622210,Trabalhador da Cultura de Sisal,6222,62,6
+622215,Trabalhador da Cultura do Rami,6222,62,6
+622305,Trabalhador na Olericultura (Frutos e Sementes),6223,62,6
+622310,Trabalhador na Olericultura (Legumes),6223,62,6
+622315,"Trabalhador na Olericultura (Raizes, Bulbos e Tuberculos)",6223,62,6
+622320,"Trabalhador na Olericultura (Talos, Folhas e Flores)",6223,62,6
+622405,Trabalhador no Cultivo de Flores e Folhagens de Corte,6224,62,6
+622410,Trabalhador no Cultivo de Flores em Vaso,6224,62,6
+622415,Trabalhador no Cultivo de Forracoes,6224,62,6
+622420,Trabalhador no Cultivo de Mudas,6224,62,6
+622425,Trabalhador no Cultivo de Plantas Ornamentais,6224,62,6
+622505,Trabalhador no Cultivo de Arvores Frutiferas,6225,62,6
+622510,Trabalhador no Cultivo de Especies Frutiferas Rasteiras,6225,62,6
+622515,Trabalhador no Cultivo de Trepadeiras Frutiferas,6225,62,6
+622605,Trabalhador da Cultura de Cacau,6226,62,6
+622610,Trabalhador da Cultura de Cafe,6226,62,6
+622615,Trabalhador da Cultura de Erva-Mate,6226,62,6
+622620,Trabalhador da Cultura de Fumo,6226,62,6
+622625,Trabalhador da Cultura de Guarana,6226,62,6
+622705,Trabalhador na Cultura de Amendoim,6227,62,6
+622710,Trabalhador na Cultura de Canola,6227,62,6
+622715,Trabalhador na Cultura de Coco-Da-Baia,6227,62,6
+622720,Trabalhador na Cultura de Dende,6227,62,6
+622725,Trabalhador na Cultura de Mamona,6227,62,6
+622730,Trabalhador na Cultura de Soja,6227,62,6
+622735,Trabalhador na Cultura do Girassol,6227,62,6
+622740,Trabalhador na Cultura do Linho,6227,62,6
+622805,Trabalhador da Cultura de Especiarias,6228,62,6
+622810,Trabalhador da Cultura de Plantas Aromaticas e Medicinais,6228,62,6
+623005,Adestrador de Animais,6230,62,6
+623010,Inseminador,6230,62,6
+623015,Trabalhador de Pecuaria Polivalente,6230,62,6
+623020,Tratador de Animais,6230,62,6
+623025,Casqueador de Animais,6230,62,6
+623030,Ferrador de Animais,6230,62,6
+623105,Trabalhador da Pecuaria (Asininos e Muares),6231,62,6
+623110,Trabalhador da Pecuaria (Bovinos Corte),6231,62,6
+623115,Trabalhador da Pecuaria (Bovinos Leite),6231,62,6
+623120,Trabalhador da Pecuaria (Bubalinos),6231,62,6
+623125,Trabalhador da Pecuaria (Equinos),6231,62,6
+623205,Trabalhador da Caprinocultura,6232,62,6
+623210,Trabalhador da Ovinocultura,6232,62,6
+623215,Trabalhador da Suinocultura,6232,62,6
+623305,Trabalhador da Avicultura de Corte,6233,62,6
+623310,Trabalhador da Avicultura de Postura,6233,62,6
+623315,Operador de Incubadora,6233,62,6
+623320,Trabalhador da Cunicultura,6233,62,6
+623325,Sexador,6233,62,6
+623405,Trabalhador em Criatorios de Animais Produtores de Veneno,6234,62,6
+623410,Trabalhador na Apicultura,6234,62,6
+623415,Trabalhador na Minhocultura,6234,62,6
+623420,Trabalhador na Sericicultura,6234,62,6
+630105,Supervisor da Aquicultura,6301,63,6
+630110,Supervisor da Area Florestal,6301,63,6
+631005,Catador de Caranguejos e Siris,6310,63,6
+631010,Catador de Mariscos,6310,63,6
+631015,Pescador Artesanal de Lagostas,6310,63,6
+631020,Pescador Artesanal de Peixes e Camaroes,6310,63,6
+631105,Pescador Artesanal de Agua Doce,6311,63,6
+631205,Pescador Industrial,6312,63,6
+631210,Pescador Profissional,6312,63,6
+631305,Criador de Camaroes,6313,63,6
+631310,Criador de Jacares,6313,63,6
+631315,Criador de Mexilhoes,6313,63,6
+631320,Criador de Ostras,6313,63,6
+631325,Criador de Peixes,6313,63,6
+631330,Criador de Quelonios,6313,63,6
+631335,Criador de Ras,6313,63,6
+631405,Gelador Industrial,6314,63,6
+631410,Gelador Profissional,6314,63,6
+631415,Proeiro,6314,63,6
+631420,Redeiro (Pesca),6314,63,6
+632005,Guia Florestal,6320,63,6
+632010,Raizeiro,6320,63,6
+632015,Viveirista Florestal,6320,63,6
+632105,Classificador de Toras,6321,63,6
+632110,Cubador de Madeira,6321,63,6
+632115,Identificador Florestal,6321,63,6
+632120,Operador de Motosserra,6321,63,6
+632125,"Trabalhador de Extracao Florestal, em Geral",6321,63,6
+632205,Seringueiro,6322,63,6
+632210,Trabalhador da Exploracao de Especies Produtoras de Gomas nao Elasticas,6322,63,6
+632215,Trabalhador da Exploracao de Resinas,6322,63,6
+632305,Trabalhador da Exploracao de Andiroba,6323,63,6
+632310,Trabalhador da Exploracao de Babacu,6323,63,6
+632315,Trabalhador da Exploracao de Bacaba,6323,63,6
+632320,Trabalhador da Exploracao de Buriti,6323,63,6
+632325,Trabalhador da Exploracao de Carnauba,6323,63,6
+632330,Trabalhador da Exploracao de Coco-Da-Praia,6323,63,6
+632335,Trabalhador da Exploracao de Copaiba,6323,63,6
+632340,Trabalhador da Exploracao de Malva (Paina),6323,63,6
+632345,Trabalhador da Exploracao de Murumuru,6323,63,6
+632350,Trabalhador da Exploracao de Oiticica,6323,63,6
+632355,Trabalhador da Exploracao de Ouricuri,6323,63,6
+632360,Trabalhador da Exploracao de Pequi,6323,63,6
+632365,Trabalhador da Exploracao de Piacava,6323,63,6
+632370,Trabalhador da Exploracao de Tucum,6323,63,6
+632405,Trabalhador da Exploracao de Acai,6324,63,6
+632410,Trabalhador da Exploracao de Castanha,6324,63,6
+632415,Trabalhador da Exploracao de Pinhao,6324,63,6
+632420,Trabalhador da Exploracao de Pupunha,6324,63,6
+632505,"Trabalhador da Exploracao de Arvores e Arbustos Produtores de Substancias Aromat., Medic. e Toxicas",6325,63,6
+632510,"Trabalhador da Exploracao de Cipos Produtores de Substancias Aromaticas, Medicinais e Toxicas",6325,63,6
+632515,Trabalhador da Exploracao de Madeiras Tanantes,6325,63,6
+632520,"Trabalhador da Exploracao de Raizes Produtoras de Substancias Aromaticas, Medicinais e Toxicas",6325,63,6
+632525,"Trabalhador da Extracao de Substancias Aromaticas, Medicinais e Toxicas, em Geral",6325,63,6
+632605,Carvoeiro,6326,63,6
+632610,Carbonizador,6326,63,6
+632615,Ajudante de Carvoaria,6326,63,6
+641005,Operador de Colheitadeira,6410,64,6
+641010,Operador de Maquinas de Beneficiamento de Produtos Agricolas,6410,64,6
+641015,Tratorista Agricola,6410,64,6
+642005,Operador de Colhedor Florestal,6420,64,6
+642010,Operador de Maquinas Florestais Estaticas,6420,64,6
+642015,Operador de Trator Florestal,6420,64,6
+643005,Trabalhador na Operacao de Sistema de Irrigacao Localizada (Microaspersao e Gotejamento),6430,64,6
+643010,Trabalhador na Operacao de Sistema de Irrigacao por Aspersao (Pivo Central),6430,64,6
+643015,Trabalhador na Operacao de Sistemas Convencionais de Irrigacao por Aspersao,6430,64,6
+643020,Trabalhador na Operacao de Sistemas de Irrigacao e Aspersao (Alto Propelido),6430,64,6
+643025,Trabalhador na Operacao de Sistemas de Irrigacao por Superficie e Drenagem,6430,64,6
+710105,Supervisor de Apoio Operacional na Mineracao,7101,71,7
+710110,Supervisor de Extracao de Sal,7101,71,7
+710115,Supervisor de Perfuracao e Desmonte,7101,71,7
+710120,Supervisor de Producao na Mineracao,7101,71,7
+710125,Supervisor de Transporte na Mineracao,7101,71,7
+710205,Mestre (Construcao Civil),7102,71,7
+710210,Mestre de Linhas (Ferrovias),7102,71,7
+710215,Inspetor de Terraplenagem,7102,71,7
+710220,Supervisor de Usina de Concreto,7102,71,7
+710225,Fiscal de Patio de Usina de Concreto,7102,71,7
+711105,Amostrador de Minerios,7111,71,7
+711110,Canteiro,7111,71,7
+711115,Destrocador de Pedra,7111,71,7
+711120,Detonador,7111,71,7
+711125,Escorador de Minas,7111,71,7
+711130,Mineiro,7111,71,7
+711205,Operador de Caminhao (Minas e Pedreiras),7112,71,7
+711210,Operador de Carregadeira,7112,71,7
+711215,Operador de Maquina Cortadora (Minas e Pedreiras),7112,71,7
+711220,Operador de Maquina de Extracao Continua (Minas de Carvao),7112,71,7
+711225,Operador de Maquina Perfuradora (Minas e Pedreiras),7112,71,7
+711230,Operador de Maquina Perfuratriz,7112,71,7
+711235,Operador de Motoniveladora (Extracao de Minerais Solidos),7112,71,7
+711240,Operador de Schutthecar,7112,71,7
+711245,Operador de Trator (Minas e Pedreiras),7112,71,7
+711305,Operador de Sonda de Percussao,7113,71,7
+711310,Operador de Sonda Rotativa,7113,71,7
+711315,Sondador (Pocos de Petroleo e Gas),7113,71,7
+711320,Sondador de Pocos (Exceto de Petroleo e Gas),7113,71,7
+711325,Plataformista (Petroleo),7113,71,7
+711330,Torrista (Petroleo),7113,71,7
+711405,Garimpeiro,7114,71,7
+711410,Operador de Salina (Sal Marinho),7114,71,7
+712105,Moleiro de Minerios,7121,71,7
+712110,Operador de Aparelho de Flotacao,7121,71,7
+712115,Operador de Aparelho de Precipitacao (Minas de Ouro ou Prata),7121,71,7
+712120,Operador de Britador de Mandibulas,7121,71,7
+712125,Operador de Espessador,7121,71,7
+712130,Operador de Jig (Minas),7121,71,7
+712135,Operador de Peneiras Hidraulicas,7121,71,7
+712205,Cortador de Pedras,7122,71,7
+712210,Gravador de Inscricoes em Pedra,7122,71,7
+712215,Gravador de Relevos em Pedra,7122,71,7
+712220,Polidor de Pedras,7122,71,7
+712225,Torneiro (Lavra de Pedra),7122,71,7
+712230,Tracador de Pedras,7122,71,7
+715105,Operador de Bate-Estacas,7151,71,7
+715110,Operador de Compactadora de Solos,7151,71,7
+715115,Operador de Escavadeira,7151,71,7
+715120,Operador de Maquina de Abrir Valas,7151,71,7
+715125,Operador de Maquinas de Construcao Civil e Mineracao,7151,71,7
+715130,Operador de Motoniveladora,7151,71,7
+715135,Operador de Pa Carregadeira,7151,71,7
+715140,"Operador de Pavimentadora (Asfalto, Concreto e Materiais Similares)",7151,71,7
+715145,Operador de Trator de Lamina,7151,71,7
+715205,Calceteiro,7152,71,7
+715210,Pedreiro,7152,71,7
+715215,Pedreiro (Chamines Industriais),7152,71,7
+715220,Pedreiro (Material Refratario),7152,71,7
+715225,Pedreiro (Mineracao),7152,71,7
+715230,Pedreiro de Edificacoes,7152,71,7
+715305,Armador de Estrutura de Concreto,7153,71,7
+715310,Moldador de Corpos de Prova em Usinas de Concreto,7153,71,7
+715315,Armador de Estrutura de Concreto Armado,7153,71,7
+715405,Operador de Betoneira,7154,71,7
+715410,Operador de Bomba de Concreto,7154,71,7
+715415,Operador de Central de Concreto,7154,71,7
+715420,Operador De Usina De Asfalto,7154,71,7
+715505,Carpinteiro,7155,71,7
+715510,Carpinteiro (Esquadrias),7155,71,7
+715515,Carpinteiro (Cenarios),7155,71,7
+715520,Carpinteiro (Mineracao),7155,71,7
+715525,Carpinteiro de Obras,7155,71,7
+715530,Carpinteiro (Telhados),7155,71,7
+715535,Carpinteiro de Formas para Concreto,7155,71,7
+715540,"Carpinteiro de Obras Civis de Arte (Pontes, Tuneis, Barragens)",7155,71,7
+715545,Montador de Andaimes (Edificacoes),7155,71,7
+715605,Eletricista de Instalacoes (Cenarios),7156,71,7
+715610,Eletricista de Instalacoes (Edificios),7156,71,7
+715615,Eletricista de Instalacoes,7156,71,7
+715705,Aplicador de Asfalto Impermeabilizante (Coberturas),7157,71,7
+715710,Instalador de Isolantes Acusticos,7157,71,7
+715715,Instalador de Isolantes Termicos (Refrigeracao e Climatizacao),7157,71,7
+715720,Instalador de Isolantes Termicos de Caldeira e Tubulacoes,7157,71,7
+715725,"Instalador de Material Isolante, a Mao (Edificacoes)",7157,71,7
+715730,"Instalador de Material Isolante, a Maquina (Edificacoes)",7157,71,7
+716105,Acabador de Superficies de Concreto,7161,71,7
+716110,Revestidor de Superficies de Concreto,7161,71,7
+716205,Telhador (Telhas de Argila e Materias Similares),7162,71,7
+716210,Telhador (Telhas de Cimento-Amianto),7162,71,7
+716215,Telhador (Telhas Metalicas),7162,71,7
+716220,Telhador (Telhas Platicas),7162,71,7
+716305,Vidraceiro,7163,71,7
+716310,Vidraceiro (Edificacoes),7163,71,7
+716315,Vidraceiro (Vitrais),7163,71,7
+716405,Gesseiro,7164,71,7
+716505,Assoalhador,7165,71,7
+716510,Ladrilheiro,7165,71,7
+716515,Pastilheiro,7165,71,7
+716520,Lustrador de Piso,7165,71,7
+716525,Marmorista (Construcao),7165,71,7
+716530,Mosaista,7165,71,7
+716535,Taqueiro,7165,71,7
+716540,Rejuntador de Revestimentos,7165,71,7
+716605,Calafetador,7166,71,7
+716610,Pintor de Obras,7166,71,7
+716615,"Revestidor de Interiores (Papel, Material Plastico e Emborrachados)",7166,71,7
+717005,Demolidor de Edificacoes,7170,71,7
+717010,Operador de Martelete,7170,71,7
+717015,Poceiro (Edificacoes),7170,71,7
+717020,Servente de Obras,7170,71,7
+717025,Vibradorista,7170,71,7
+720105,Mestre (Afiador de Ferramentas),7201,72,7
+720110,Mestre de Caldeiraria,7201,72,7
+720115,Mestre de Ferramentaria,7201,72,7
+720120,Mestre de Forjaria,7201,72,7
+720125,Mestre de Fundicao,7201,72,7
+720130,Mestre de Galvanoplastia,7201,72,7
+720135,Mestre de Pintura (Tratamento de Superficies),7201,72,7
+720140,Mestre de Soldagem,7201,72,7
+720145,Mestre de Trefilacao de Metais,7201,72,7
+720150,Mestre de Usinagem,7201,72,7
+720155,Mestre Serralheiro,7201,72,7
+720160,Supervisor de Controle de Tratamento Termico,7201,72,7
+720205,Mestre (Construcao Naval),7202,72,7
+720210,Mestre (Industria de Automotores e Material de Transportes),7202,72,7
+720215,Mestre (Industria de Maquinas e Outros Equipamentos Mecanicos),7202,72,7
+720220,Mestre de Construcao de Fornos,7202,72,7
+721105,Ferramenteiro,7211,72,7
+721110,"Ferramenteiro de Mandris, Calibradores e Outros Dispositivos",7211,72,7
+721115,Modelador de Metais (Fundicao),7211,72,7
+721205,Operador de Maquina de Eletroerosao,7212,72,7
+721210,Operador de Maquinas Operatrizes,7212,72,7
+721215,Operador de Maquinas-Ferramenta Convencionais,7212,72,7
+721220,Operador de Usinagem Convencional por Abrasao,7212,72,7
+721225,Preparador de Maquinas-Ferramenta,7212,72,7
+721305,Afiador de Cardas,7213,72,7
+721310,Afiador de Cutelaria,7213,72,7
+721315,Afiador de Ferramentas,7213,72,7
+721320,Afiador de Serras,7213,72,7
+721325,Polidor de Metais,7213,72,7
+721405,Operador de Centro de Usinagem com Comando Numerico,7214,72,7
+721410,Operador de Fresadora com Comando Numerico,7214,72,7
+721415,Operador de Mandriladora com Comando Numerico,7214,72,7
+721420,"Operador de Maquina Eletroerosao, À Fio, com Comando Numerico",7214,72,7
+721425,Operador de Retificadora com Comando Numerico,7214,72,7
+721430,Operador de Torno com Comando Numerico,7214,72,7
+722105,Forjador,7221,72,7
+722110,Forjador a Martelo,7221,72,7
+722115,Forjador Prensista,7221,72,7
+722205,Fundidor de Metais,7222,72,7
+722210,Lingotador,7222,72,7
+722215,Operador de Acabamento de Pecas Fundidas,7222,72,7
+722220,Operador de Maquina Centrifugadora de Fundicao,7222,72,7
+722225,Operador de Maquina de Fundir Sob Pressao,7222,72,7
+722230,Operador de Vazamento (Lingotamento),7222,72,7
+722235,Preparador de Panelas (Lingotamento),7222,72,7
+722305,"Macheiro, a Mao",7223,72,7
+722310,"Macheiro, a  Maquina",7223,72,7
+722315,"Moldador, a  Mao",7223,72,7
+722320,"Moldador, a  Maquina",7223,72,7
+722325,Operador de Equipamentos de Preparacao de Areia,7223,72,7
+722330,Operador de Maquina de Moldar Automatizada,7223,72,7
+722405,Cableador,7224,72,7
+722410,Estirador de Tubos de Metal sem Costura,7224,72,7
+722415,"Trefilador de Metais, À Maquina",7224,72,7
+723105,Cementador de Metais,7231,72,7
+723110,Normalizador de Metais e de Compositos,7231,72,7
+723115,Operador de Equipamento para Resfriamento,7231,72,7
+723120,Operador de Forno de Tratamento Termico de Metais,7231,72,7
+723125,Temperador de Metais e de Compositos,7231,72,7
+723205,Decapador,7232,72,7
+723210,Fosfatizador,7232,72,7
+723215,Galvanizador,7232,72,7
+723220,Metalizador a Pistola,7232,72,7
+723225,Metalizador (Banho Quente),7232,72,7
+723230,Operador de Maquina Recobridora de Arame,7232,72,7
+723235,Operador de Zincagem (Processo Eletrolitico),7232,72,7
+723240,Oxidador,7232,72,7
+723305,Operador de Equipamento de Secagem de Pintura,7233,72,7
+723310,Pintor a Pincel e Rolo (Exceto Obras e Estruturas Metalicas),7233,72,7
+723315,Pintor de Estruturas Metalicas,7233,72,7
+723320,Pintor de Veiculos (Fabricacao),7233,72,7
+723325,Pintor por Imersao,7233,72,7
+723330,"Pintor, a  Pistola (Exceto Obras e Estruturas Metalicas)",7233,72,7
+724105,Assentador de Canalizacao (Edificacoes),7241,72,7
+724110,Encanador,7241,72,7
+724115,Instalador de Tubulacoes,7241,72,7
+724120,Instalador de Tubulacoes (Aeronaves),7241,72,7
+724125,Instalador de Tubulacoes (Embarcacoes),7241,72,7
+724130,Instalador de Tubulacoes de Gas Combustivel (Producao e Distribuicao),7241,72,7
+724135,Instalador de Tubulacoes de Vapor (Producao e Distribuicao),7241,72,7
+724205,Montador de Estruturas Metalicas,7242,72,7
+724210,Montador de Estruturas Metalicas de Embarcacoes,7242,72,7
+724215,Rebitador a  Martelo Pneumatico,7242,72,7
+724220,Preparador de Estruturas Metalicas,7242,72,7
+724225,Riscador de Estruturas Metalicas,7242,72,7
+724230,"Rebitador, a  Mao",7242,72,7
+724305,Brasador,7243,72,7
+724310,Oxicortador a Mao e a  Maquina,7243,72,7
+724315,Soldador,7243,72,7
+724320,Soldador a  Oxigas,7243,72,7
+724325,Soldador Eletrico,7243,72,7
+724405,Caldeireiro (Chapas de Cobre),7244,72,7
+724410,Caldeireiro (Chapas de Ferro e Aco),7244,72,7
+724415,Chapeador,7244,72,7
+724420,Chapeador de Carrocerias Metalicas (Fabricacao),7244,72,7
+724425,Chapeador Naval,7244,72,7
+724430,Chapeador de Aeronaves,7244,72,7
+724435,Funileiro Industrial,7244,72,7
+724440,Serralheiro,7244,72,7
+724505,Operador de Maquina de Cilindrar Chapas,7245,72,7
+724510,Operador de Maquina de Dobrar Chapas,7245,72,7
+724515,Prensista (Operador de Prensa),7245,72,7
+724605,Operador de Lacos de Cabos de Aco,7246,72,7
+724610,Trancador de Cabos de Aco,7246,72,7
+725005,Ajustador Ferramenteiro,7250,72,7
+725010,Ajustador Mecanico,7250,72,7
+725015,Ajustador Mecanico (Usinagem em Bancada e em Maquinas-Ferramentas),7250,72,7
+725020,Ajustador Mecanico em Bancada,7250,72,7
+725025,Ajustador Naval (Reparo e Construcao),7250,72,7
+725030,Operador De Manutenção E Recarga De Extintor De Incêndio,7250,72,7
+725105,"Montador de Maquinas, Motores e Acessorios (Montagem em Serie)",7251,72,7
+725205,Montador de Maquinas,7252,72,7
+725210,Montador de Maquinas Graficas,7252,72,7
+725215,Montador de Maquinas Operatrizes para Madeira,7252,72,7
+725220,Montador de Maquinas Texteis,7252,72,7
+725225,Montador de Maquinas-Ferramentas (Usinagem de Metais),7252,72,7
+725305,Montador de Equipamento de Levantamento,7253,72,7
+725310,Montador de Maquinas Agricolas,7253,72,7
+725315,Montador de Maquinas de Minas e Pedreiras,7253,72,7
+725320,Montador de Maquinas de Terraplenagem,7253,72,7
+725405,Mecanico Montador de Motores de Aeronaves,7254,72,7
+725410,Mecanico Montador de Motores de Embarcacoes,7254,72,7
+725415,Mecanico Montador de Motores de Explosao e Diesel,7254,72,7
+725420,Mecanico Montador de Turboalimentadores,7254,72,7
+725505,Montador de Veiculos (Linha de Montagem),7255,72,7
+725510,Operador de Time de Montagem,7255,72,7
+725605,Montador de Estruturas de Aeronaves,7256,72,7
+725610,Montador de Sistemas de Combustivel de Aeronaves,7256,72,7
+725705,Mecanico de Refrigeracao,7257,72,7
+730105,Supervisor de Montagem e Instalacao Eletroeletronica,7301,73,7
+731105,Montador de Equipamentos Eletronicos (Aparelhos Medicos),7311,73,7
+731110,Montador de Equipamentos Eletronicos (Computadores e Equipamentos Auxiliares),7311,73,7
+731115,Montador de Equipamentos Eletricos (Instrumentos de Medicao),7311,73,7
+731120,Montador de Equipamentos Eletricos (Aparelhos Eletrodomesticos),7311,73,7
+731125,Montador de Equipamentos Eletricos (Centrais Eletricas),7311,73,7
+731130,Montador de Equipamentos Eletricos (Motores e Dinamos),7311,73,7
+731135,Montador de Equipamentos Eletricos,7311,73,7
+731140,Montador de Equipamentos Eletronicos (Instalacoes de Sinalizacao),7311,73,7
+731145,Montador de Equipamentos Eletronicos (Maquinas Industriais),7311,73,7
+731150,Montador de Equipamentos Eletronicos,7311,73,7
+731155,Montador de Equipamentos Eletricos (Elevadores e Equipamentos Similares),7311,73,7
+731160,Montador de Equipamentos Eletricos (Transformadores),7311,73,7
+731165,"Bobinador Eletricista, À Mao",7311,73,7
+731170,"Bobinador Eletricista, À Maquina",7311,73,7
+731175,Operador de Linha de Montagem (Aparelhos Eletricos),7311,73,7
+731180,Operador de Linha de Montagem (Aparelhos Eletronicos),7311,73,7
+731205,"Montador de Equipamentos Eletronicos (Estacao de Radio, Tv e Equipamentos de Radar)",7312,73,7
+731305,Instalador-Reparador de Equipamentos de Comutacao em Telefonia,7313,73,7
+731310,Instalador-Reparador de Equipamentos de Energia em Telefonia,7313,73,7
+731315,Instalador-Reparador de Equipamentos de Transmissao em Telefonia,7313,73,7
+731320,Instalador-Reparador de Linhas e Aparelhos de Telecomunicacoes,7313,73,7
+731325,Instalador-Reparador de Redes e Cabos Telefonicos,7313,73,7
+731330,Reparador de Aparelhos de Telecomunicacoes em Laboratorio,7313,73,7
+732105,"Eletricista de Manutencao de Linhas Eletricas, Telefonicas e de Comunicacao de Dados",7321,73,7
+732110,Emendador de Cabos Eletricos e Telefonicos (Aereos e Subterraneos),7321,73,7
+732115,"Examinador de Cabos, Linhas Eletricas e Telefonicas",7321,73,7
+732120,Instalador de Linhas Eletricas de Alta e Baixa - Tensao (Rede Aerea e Subterranea),7321,73,7
+732125,Instalador Eletricista (Tracao de Veiculos),7321,73,7
+732130,Instalador-Reparador de Redes Telefonicas e de Comunicacao de Dados,7321,73,7
+732135,Ligador de Linhas Telefonicas,7321,73,7
+732140,Instalador de Sistemas Fotovoltaicos,7321,73,7
+740105,Supervisor da Mecanica de Precisao,7401,74,7
+740110,Supervisor de Fabricacao de Instrumentos Musicais,7401,74,7
+741105,Ajustador de Instrumentos de Precisao,7411,74,7
+741110,Montador de Instrumentos de Optica,7411,74,7
+741115,Montador de Instrumentos de Precisao,7411,74,7
+741120,Relojoeiro (Fabricacao),7411,74,7
+741125,Relojoeiro (Reparacao),7411,74,7
+742105,Afinador de Instrumentos Musicais,7421,74,7
+742110,Confeccionador de Acordeao,7421,74,7
+742115,Confeccionador de Instrumentos de Corda,7421,74,7
+742120,"Confeccionador de Instrumentos de Percussao (Pele, Couro ou Plastico)",7421,74,7
+742125,Confeccionador de Instrumentos de Sopro (Madeira),7421,74,7
+742130,Confeccionador de Instrumentos de Sopro (Metal),7421,74,7
+742135,Confeccionador de Orgao,7421,74,7
+742140,Confeccionador de Piano,7421,74,7
+750105,Supervisor de Joalheria,7501,75,7
+750205,Supervisor da Industria de Minerais nao Metalicos (Exceto Os Derivados de Petroleo e Carvao),7502,75,7
+751005,Engastador (Joias),7510,75,7
+751010,Joalheiro,7510,75,7
+751015,Joalheiro (Reparacoes),7510,75,7
+751020,Lapidador (Joias),7510,75,7
+751105,Bate-Folha a  Maquina,7511,75,7
+751110,Fundidor (Joalheria e Ourivesaria),7511,75,7
+751115,Gravador (Joalheria e Ourivesaria),7511,75,7
+751120,Laminador de Metais Preciosos a  Mao,7511,75,7
+751125,Ourives,7511,75,7
+751130,Trefilador (Joalheria e Ourivesaria),7511,75,7
+752105,Artesao Modelador (Vidros),7521,75,7
+752110,Moldador (Vidros),7521,75,7
+752115,Soprador de Vidro,7521,75,7
+752120,Transformador de Tubos de Vidro,7521,75,7
+752205,Aplicador Serigrafico em Vidros,7522,75,7
+752210,Cortador de Vidro,7522,75,7
+752215,Gravador de Vidro a  Agua-Forte,7522,75,7
+752220,Gravador de Vidro a  Esmeril,7522,75,7
+752225,Gravador de Vidro a  Jato de Areia,7522,75,7
+752230,Lapidador de Vidros e Cristais,7522,75,7
+752235,Surfassagista,7522,75,7
+752305,Ceramista,7523,75,7
+752310,Ceramista (Torno de Pedal e Motor),7523,75,7
+752315,Ceramista (Torno Semi-Automatico),7523,75,7
+752320,Ceramista Modelador,7523,75,7
+752325,Ceramista Moldador,7523,75,7
+752330,Ceramista Prensador,7523,75,7
+752405,Decorador de Ceramica,7524,75,7
+752410,Decorador de Vidro,7524,75,7
+752415,Decorador de Vidro À Pincel,7524,75,7
+752420,Operador de Esmaltadeira,7524,75,7
+752425,Operador de Espelhamento,7524,75,7
+752430,"Pintor de Ceramica, a  Pincel",7524,75,7
+760105,Contramestre de Acabamento (Industria Textil),7601,76,7
+760110,Contramestre de Fiacao (Industria Textil),7601,76,7
+760115,Contramestre de Malharia (Industria Textil),7601,76,7
+760120,Contramestre de Tecelagem (Industria Textil),7601,76,7
+760125,Mestre (Industria Textil e de Confeccoes),7601,76,7
+760205,Supervisor de Curtimento,7602,76,7
+760305,Encarregado de Corte na Confeccao do Vestuario,7603,76,7
+760310,Encarregado de Costura na Confeccao do Vestuario,7603,76,7
+760405,Supervisor  (Industria de Calcados e Artefatos de Couro),7604,76,7
+760505,"Supervisor da Confeccao de Artefatos de Tecidos, Couros e Afins",7605,76,7
+760605,Supervisor das Artes Graficas  (Industria Editorial e Grafica),7606,76,7
+761005,Operador Polivalente da Industria Textil,7610,76,7
+761105,Classificador de Fibras Texteis,7611,76,7
+761110,Lavador de La,7611,76,7
+761205,Operador de Abertura (Fiacao),7612,76,7
+761210,Operador de Binadeira,7612,76,7
+761215,Operador de Bobinadeira,7612,76,7
+761220,Operador de Cardas,7612,76,7
+761225,Operador de Conicaleira,7612,76,7
+761230,Operador de Filatorio,7612,76,7
+761235,Operador de Laminadeira e Reunideira,7612,76,7
+761240,Operador de Macaroqueira,7612,76,7
+761245,Operador de Open-End,7612,76,7
+761250,Operador de Passador (Fiacao),7612,76,7
+761255,Operador de Penteadeira,7612,76,7
+761260,Operador de Retorcedeira,7612,76,7
+761303,Tecelao (Redes),7613,76,7
+761306,Tecelao (Rendas e Bordados),7613,76,7
+761309,Tecelao (Tear Automatico),7613,76,7
+761312,Tecelao (Tear Jacquard),7613,76,7
+761315,Tecelao (Tear Mecanico de Maquineta),7613,76,7
+761318,Tecelao (Tear Mecanico de Xadrez),7613,76,7
+761321,Tecelao (Tear Mecanico Liso),7613,76,7
+761324,"Tecelao (Tear Mecanico, Exceto Jacquard)",7613,76,7
+761327,"Tecelao de Malhas, a  Maquina",7613,76,7
+761330,Tecelao de Malhas (Maquina Circular),7613,76,7
+761333,Tecelao de Malhas (Maquina Retilinea),7613,76,7
+761336,"Tecelao de Meias, a  Maquina",7613,76,7
+761339,Tecelao de Meias (Maquina Circular),7613,76,7
+761342,Tecelao de Meias (Maquina Retilinea),7613,76,7
+761345,"Tecelao de Tapetes, a  Maquina",7613,76,7
+761348,Operador de Engomadeira de Urdume,7613,76,7
+761351,Operador de Espuladeira,7613,76,7
+761354,Operador de Maquina de Cordoalha,7613,76,7
+761357,Operador de Urdideira,7613,76,7
+761360,Passamaneiro a  Maquina,7613,76,7
+761363,Remetedor de Fios,7613,76,7
+761366,Picotador de Cartoes Jacquard,7613,76,7
+761405,Alvejador (Tecidos),7614,76,7
+761410,Estampador de Tecido,7614,76,7
+761415,Operador de Calandras (Tecidos),7614,76,7
+761420,Operador de Chamuscadeira de Tecidos,7614,76,7
+761425,Operador de Impermeabilizador de Tecidos,7614,76,7
+761430,Operador de Maquina de Lavar Fios e Tecidos,7614,76,7
+761435,Operador de Rameuse,7614,76,7
+761805,Inspetor de Estamparia (Producao Textil),7618,76,7
+761810,Revisor de Fios (Producao Textil),7618,76,7
+761815,Revisor de Tecidos Acabados,7618,76,7
+761820,Revisor de Tecidos Crus,7618,76,7
+762005,Trabalhador Polivalente do Curtimento de Couros e Peles,7620,76,7
+762105,Classificador de Peles,7621,76,7
+762110,"Descarnador de Couros e Peles, À Maquina",7621,76,7
+762115,Estirador de Couros e Peles (Preparacao),7621,76,7
+762120,Fuloneiro,7621,76,7
+762125,Rachador de Couros e Peles,7621,76,7
+762205,Curtidor (Couros e Peles),7622,76,7
+762210,Classificador de Couros,7622,76,7
+762215,Enxugador de Couros,7622,76,7
+762220,Rebaixador de Couros,7622,76,7
+762305,Estirador de Couros e Peles (Acabamento),7623,76,7
+762310,Fuloneiro no Acabamento de Couros e Peles,7623,76,7
+762315,Lixador de Couros e Peles,7623,76,7
+762320,Matizador de Couros e Peles,7623,76,7
+762325,Operador de Maquinas do Acabamento de Couros e Peles,7623,76,7
+762330,Prensador de Couros e Peles,7623,76,7
+762335,Palecionador de Couros e Peles,7623,76,7
+762340,Preparador de Couros Curtidos,7623,76,7
+762345,Vaqueador de Couros e Peles,7623,76,7
+763005,Alfaiate,7630,76,7
+763010,Costureira de Pecas Sob Encomenda,7630,76,7
+763015,Costureira de Reparacao de Roupas,7630,76,7
+763020,Costureiro de Roupa de Couro e Pele,7630,76,7
+763105,Auxiliar de Corte (Preparacao da Confeccao de Roupas),7631,76,7
+763110,Cortador de Roupas,7631,76,7
+763115,Enfestador de Roupas,7631,76,7
+763120,Riscador de Roupas,7631,76,7
+763125,Ajudante de Confecção,7631,76,7
+763205,"Costureiro de Roupas de Couro e Pele, a  Maquina na  Confeccao em Serie",7632,76,7
+763210,Costureiro na Confeccao em Serie,7632,76,7
+763215,"Costureiro, a  Maquina  na Confeccao em Serie",7632,76,7
+763305,Arrematadeira,7633,76,7
+763310,"Bordador, À Maquina",7633,76,7
+763315,Marcador de Pecas Confeccionadas para Bordar,7633,76,7
+763320,Operador de Maquina de Costura de Acabamento,7633,76,7
+763325,Passadeira de Pecas Confeccionadas,7633,76,7
+764005,Trabalhador Polivalente da Confeccao de Calcados,7640,76,7
+764105,"Cortador de Calcados, a  Maquina (Exceto Solas e Palmilhas)",7641,76,7
+764110,"Cortador de Solas e Palmilhas, a  Maquina",7641,76,7
+764115,Preparador de Calcados,7641,76,7
+764120,Preparador de Solas e Palmilhas,7641,76,7
+764205,"Costurador de Calcados, a  Maquina",7642,76,7
+764210,Montador de Calcados,7642,76,7
+764305,Acabador de Calcados,7643,76,7
+765005,Confeccionador de Artefatos de Couro (Exceto Sapatos),7650,76,7
+765010,Chapeleiro de Senhoras,7650,76,7
+765015,Boneleiro,7650,76,7
+765105,Cortador de Artefatos de Couro (Exceto Roupas e Calcados),7651,76,7
+765110,Cortador de Tapecaria,7651,76,7
+765205,Colchoeiro (Confeccao de Colchoes),7652,76,7
+765215,Confeccionador de Brinquedos de Pano,7652,76,7
+765225,"Confeccionador de Velas Nauticas, Barracas e Toldos",7652,76,7
+765230,Estofador de Avioes,7652,76,7
+765235,Estofador de Moveis,7652,76,7
+765240,Tapeceiro de Autos,7652,76,7
+765310,"Costurador de Artefatos de Couro, a  Maquina (Exceto Roupas e Calcados)",7653,76,7
+765315,Montador de Artefatos de Couro (Exceto Roupas e Calcados),7653,76,7
+765405,Trabalhador do Acabamento de Artefatos de Tecidos e Couros,7654,76,7
+766105,Copiador de Chapa,7661,76,7
+766115,Gravador de Matriz para Flexografia (Clicherista),7661,76,7
+766120,Editor de Texto e Imagem,7661,76,7
+766125,Montador de Fotolito (Analogico e Digital),7661,76,7
+766130,Gravador de Matriz para Rotogravura (Eletromecanico e Quimico),7661,76,7
+766135,Gravador de Matriz Calcografica,7661,76,7
+766140,Gravador de Matriz Serigrafica,7661,76,7
+766145,Operador de Sistemas de Prova (Analogico e Digital),7661,76,7
+766150,Operador de Processo de Tratamento de Imagem,7661,76,7
+766155,Programador Visual Grafico,7661,76,7
+766205,Impressor (Serigrafia),7662,76,7
+766210,Impressor Calcografico,7662,76,7
+766215,Impressor de Ofsete (Plano e Rotativo),7662,76,7
+766220,Impressor de Rotativa,7662,76,7
+766225,Impressor de Rotogravura,7662,76,7
+766230,Impressor Digital,7662,76,7
+766235,Impressor Flexografico,7662,76,7
+766240,Impressor Letterset,7662,76,7
+766245,Impressor Tampografico,7662,76,7
+766250,Impressor Tipografico,7662,76,7
+766305,Acabador de Embalagens (Flexiveis e Cartotecnicas),7663,76,7
+766310,Impressor de Corte e Vinco,7663,76,7
+766315,Operador de Acabamento (Industria Grafica),7663,76,7
+766320,Operador de Guilhotina (Corte de Papel),7663,76,7
+766325,Preparador de Matrizes de Corte e Vinco,7663,76,7
+766405,Laboratorista Fotografico,7664,76,7
+766410,"Revelador de Filmes Fotograficos, em Preto e Branco",7664,76,7
+766415,"Revelador de Filmes Fotograficos, em Cores",7664,76,7
+766420,Auxiliar de Radiologia (Revelacao Fotografica),7664,76,7
+768105,Tecelao (Tear Manual),7681,76,7
+768110,"Tecelao de Tapetes, a  Mao",7681,76,7
+768115,"Tricoteiro, À Mao",7681,76,7
+768120,Redeiro,7681,76,7
+768125,Chapeleiro (Chapeus de Palha),7681,76,7
+768130,"Crocheteiro, a  Mao",7681,76,7
+768205,"Bordador, a  Mao",7682,76,7
+768210,Cerzidor,7682,76,7
+768305,Artifice do Couro,7683,76,7
+768310,"Cortador de Calcados, a  Mao (Exceto Solas)",7683,76,7
+768315,"Costurador de Artefatos de Couro, a  Mao (Exceto Roupas e Calcados)",7683,76,7
+768320,Sapateiro (Calcados Sob Medida),7683,76,7
+768325,Seleiro,7683,76,7
+768605,Tipografo,7686,76,7
+768610,Linotipista,7686,76,7
+768615,Monotipista,7686,76,7
+768620,Paginador,7686,76,7
+768625,Pintor de Letreiros,7686,76,7
+768630,Confeccionador de Carimbos de Borracha,7686,76,7
+768705,"Gravador, À Mao (Encadernacao)",7687,76,7
+768710,Restaurador de Livros,7687,76,7
+770105,Mestre (Industria de Madeira e Mobiliario),7701,77,7
+770110,Mestre Carpinteiro,7701,77,7
+771105,Marceneiro,7711,77,7
+771110,Modelador de Madeira,7711,77,7
+771115,Maquetista na Marcenaria,7711,77,7
+771120,Tanoeiro,7711,77,7
+772105,Classificador de Madeira,7721,77,7
+772110,Impregnador de Madeira,7721,77,7
+772115,Secador de Madeira,7721,77,7
+773105,Cortador de Laminados de Madeira,7731,77,7
+773110,Operador de Serras no Desdobramento de Madeira,7731,77,7
+773115,Serrador de Bordas no Desdobramento de Madeira,7731,77,7
+773120,Serrador de Madeira,7731,77,7
+773125,Serrador de Madeira (Serra Circular Multipla),7731,77,7
+773130,Serrador de Madeira (Serra de Fita Multipla),7731,77,7
+773205,Operador de Maquina Intercaladora e Placas (Compensados),7732,77,7
+773210,Prensista de Aglomerados,7732,77,7
+773215,Prensista de Compensados,7732,77,7
+773220,Preparador de Aglomerantes,7732,77,7
+773305,Operador de Desempenadeira na Usinagem Convencional de Madeira,7733,77,7
+773310,Operador de Entalhadeira (Usinagem de Madeira),7733,77,7
+773315,Operador de Fresadora (Usinagem de Madeira),7733,77,7
+773320,Operador de Lixadeira (Usinagem de Madeira),7733,77,7
+773325,"Operador de Maquina de Usinagem Madeira, em Geral",7733,77,7
+773330,Operador de Molduradora (Usinagem de Madeira),7733,77,7
+773335,Operador de Plaina Desengrossadeira,7733,77,7
+773340,Operador de Serras (Usinagem de Madeira),7733,77,7
+773345,Operador de Torno Automatico (Usinagem de Madeira),7733,77,7
+773350,Operador de Tupia (Usinagem de Madeira),7733,77,7
+773355,Torneiro na Usinagem Convencional de Madeira,7733,77,7
+773405,Operador de Maquina Bordatriz,7734,77,7
+773410,Operador de Maquina de Cortina D´Agua (Producao de Moveis),7734,77,7
+773415,Operador de Maquina de Usinagem de Madeira (Producao em Serie),7734,77,7
+773420,Operador de Prensa de Alta Frequencia na Usinagem de Madeira,7734,77,7
+773505,Operador de Centro de Usinagem de Madeira (Cnc),7735,77,7
+773510,Operador de Maquinas de Usinar Madeira (Cnc),7735,77,7
+774105,Montador de Moveis e Artefatos de Madeira,7741,77,7
+775105,Entalhador  de Madeira,7751,77,7
+775110,Folheador de Moveis de Madeira,7751,77,7
+775115,Lustrador de Pecas de Madeira,7751,77,7
+775120,Marcheteiro,7751,77,7
+776405,Cesteiro,7764,77,7
+776410,"Confeccionador de Escovas, Pinceis e Produtos Similares (A Mao)",7764,77,7
+776415,"Confeccionador de Escovas, Pinceis e Produtos Similares (A Maquina)",7764,77,7
+776420,"Confeccionador de Moveis de Vime, Junco e Bambu",7764,77,7
+776425,Esteireiro,7764,77,7
+776430,Vassoureiro,7764,77,7
+777105,Carpinteiro Naval (Construcao de Pequenas Embarcacoes),7771,77,7
+777110,Carpinteiro Naval (Embarcacoes),7771,77,7
+777115,Carpinteiro Naval (Estaleiros),7771,77,7
+777205,Carpinteiro de Carretas,7772,77,7
+777210,Carpinteiro de Carrocerias,7772,77,7
+780105,Supervisor de Embalagem e Etiquetagem,7801,78,7
+781105,Condutor de Processos Robotizados de Pintura,7811,78,7
+781110,Condutor de Processos Robotizados de Soldagem,7811,78,7
+781305,Operador de Veiculos Subaquaticos Controlados Remotamente,7813,78,7
+781310,Operador De Aeronaves Não Tripuladas,7813,78,7
+781705,Mergulhador Profissional (Raso e Profundo),7817,78,7
+782105,Operador de Draga,7821,78,7
+782110,Operador de Guindaste (Fixo),7821,78,7
+782115,Operador de Guindaste Movel,7821,78,7
+782120,Operador de Maquina Rodoferroviaria,7821,78,7
+782125,Operador de Monta-Cargas (Construcao Civil),7821,78,7
+782130,Operador de Ponte Rolante,7821,78,7
+782135,Operador de Portico Rolante,7821,78,7
+782140,Operador de Talha Eletrica,7821,78,7
+782145,Sinaleiro (Ponte-Rolante),7821,78,7
+782205,Guincheiro (Construcao Civil),7822,78,7
+782210,Operador de Docagem,7822,78,7
+782220,Operador de Empilhadeira,7822,78,7
+782305,Motorista de Carro de Passeio,7823,78,7
+782310,Motorista de Furgao ou Veiculo Similar,7823,78,7
+782315,Motorista de Taxi,7823,78,7
+782320,Condutor de Ambulancia,7823,78,7
+782405,Motorista de Onibus Rodoviario,7824,78,7
+782410,Motorista de Onibus Urbano,7824,78,7
+782415,Motorista de Trolebus,7824,78,7
+782505,Caminhoneiro Autonomo (Rotas Regionais e Internacionais),7825,78,7
+782510,Motorista de Caminhao (Rotas Regionais e Internacionais),7825,78,7
+782515,Motorista Operacional de Guincho,7825,78,7
+782605,Operador de Trem de Metro,7826,78,7
+782610,Maquinista de Trem,7826,78,7
+782615,Maquinista de Trem Metropolitano,7826,78,7
+782620,Motorneiro,7826,78,7
+782625,Auxiliar de Maquinista de Trem,7826,78,7
+782630,Operador de Teleferico (Passageiros),7826,78,7
+782705,Marinheiro de Conves (Maritimo e Fluviario),7827,78,7
+782710,Marinheiro de Maquinas,7827,78,7
+782715,Moco de Conves (Maritimo e Fluviario),7827,78,7
+782720,Moco de Maquinas (Maritimo e Fluviario),7827,78,7
+782721,Marinheiro de Esporte e Recreio,7827,78,7
+782725,Marinheiro de Esporte e Recreio (Desativado em 01/2009),7827,78,7
+782730,Marinheiro Auxiliar de Convés (Marítimo e Aquaviário),7827,78,7
+782735,Marinheiro Auxiliar de Maquinas (Marítimo e Aquaviário),7827,78,7
+782805,Condutor de Veiculos de Tracao Animal (Ruas e Estradas),7828,78,7
+782810,Tropeiro,7828,78,7
+782815,Boiadeiro,7828,78,7
+782820,Condutor de Veiculos a Pedais,7828,78,7
+783105,Agente de Patio,7831,78,7
+783110,Manobrador,7831,78,7
+783205,Carregador (Aeronaves),7832,78,7
+783210,Carregador (Armazem),7832,78,7
+783215,Carregador (Veiculos de Transportes Terrestres),7832,78,7
+783220,Estivador,7832,78,7
+783225,Ajudante de Motorista,7832,78,7
+783230,Bloqueiro (Trabalhador Portuario),7832,78,7
+783235,Trabalhador Portuario de Capatazia,7832,78,7
+783240,Amarrador e Desamarrado de Embarcacoes,7832,78,7
+784105,"Embalador, a Mao",7841,78,7
+784110,"Embalador, a Maquina",7841,78,7
+784115,Operador de Maquina de Etiquetar,7841,78,7
+784120,Operador de Maquina de Envasar Liquidos,7841,78,7
+784125,Operador de Prensa de Enfardamento,7841,78,7
+784205,Alimentador de Linha de Producao,7842,78,7
+791105,Artesão Bordador,7911,79,7
+791110,Artesão Ceramista,7911,79,7
+791115,Artesão com Material Reciclável,7911,79,7
+791120,Artesão Confeccionador de Biojóias e Ecojóias,7911,79,7
+791125,Artesão do Couro,7911,79,7
+791130,Artesão Escultor,7911,79,7
+791135,Artesão Moveleiro (Exceto Reciclado),7911,79,7
+791140,Artesão Tecelão,7911,79,7
+791145,Artesão Trançador,7911,79,7
+791150,Artesão Crocheteiro,7911,79,7
+791155,Artesão Tricoteiro,7911,79,7
+791160,Artesão Rendeiro,7911,79,7
+810105,Mestre (Industria Petroquimica e Carboquimica),8101,81,8
+810110,Mestre de Producao Quimica,8101,81,8
+810205,Mestre (Industria de Borracha e Plastico),8102,81,8
+810305,Mestre de Producao Farmaceutica,8103,81,8
+811005,Operador de Processos Quimicos e Petroquimicos,8110,81,8
+811010,"Operador de Sala de Controle de Instalacoes Quimicas, Petroquimicas e Afins",8110,81,8
+811105,Moleiro (Tratamentos Quimicos e Afins),8111,81,8
+811110,Operador de Maquina Misturadeira (Tratamentos Quimicos e Afins),8111,81,8
+811115,Operador de Britadeira (Tratamentos Quimicos e Afins),8111,81,8
+811120,Operador de Concentracao,8111,81,8
+811125,Trabalhador da Fabricacao de Resinas e Vernizes,8111,81,8
+811130,Trabalhador de Fabricacao de Tintas,8111,81,8
+811205,Operador de Calcinacao (Tratamento Quimico e Afins),8112,81,8
+811215,Operador de Tratamento Quimico de Materiais Radioativos,8112,81,8
+811305,Operador de Centrifugadora (Tratamentos Quimicos e Afins),8113,81,8
+811310,Operador de Exploracao de Petroleo,8113,81,8
+811315,Operador de Filtro de Secagem (Mineracao),8113,81,8
+811320,Operador de Filtro de Tambor Rotativo (Tratamentos Quimicos e Afins),8113,81,8
+811325,Operador de Filtro-Esteira (Mineracao),8113,81,8
+811330,Operador de Filtro-Prensa (Tratamentos Quimicos e Afins),8113,81,8
+811335,Operador de Filtros de Parafina (Tratamentos Quimicos e Afins),8113,81,8
+811405,Destilador de Madeira,8114,81,8
+811410,Destilador de Produtos Quimicos (Exceto Petroleo),8114,81,8
+811415,"Operador de Alambique de Funcionamento Continuo (Produtos Quimicos, Exceto Petroleo)",8114,81,8
+811420,"Operador de Aparelho de Reacao e Conversao (Produtos Quimicos, Exceto Petroleo)",8114,81,8
+811425,Operador de Equipamento de Destilacao de Alcool,8114,81,8
+811430,Operador de Evaporador na Destilacao,8114,81,8
+811505,Operador de Painel de Controle (Refinacao de Petroleo),8115,81,8
+811510,Operador de Transferencia e Estocagem - na Refinacao do Petroleo,8115,81,8
+811605,Operador de Britador de Coque,8116,81,8
+811610,Operador de Carro de Apagamento e Coque,8116,81,8
+811615,Operador de Destilacao e Subprodutos de Coque,8116,81,8
+811620,Operador de Enfornamento e Desenfornamento de Coque,8116,81,8
+811625,Operador de Exaustor (Coqueria),8116,81,8
+811630,Operador de Painel de Controle,8116,81,8
+811635,Operador de Preservacao e Controle Termico,8116,81,8
+811640,Operador de Reator de Coque de Petroleo,8116,81,8
+811645,Operador de Refrigeracao (Coqueria),8116,81,8
+811650,Operador de Sistema de Reversao (Coqueria),8116,81,8
+811705,Bamburista,8117,81,8
+811710,Calandrista de Borracha,8117,81,8
+811715,Confeccionador de Pneumaticos,8117,81,8
+811725,Confeccionador de Velas por Imersao,8117,81,8
+811735,Confeccionador de Velas por Moldagem,8117,81,8
+811745,Laminador de Plastico,8117,81,8
+811750,Moldador de Borracha por Compressao,8117,81,8
+811760,Moldador de Plastico por Compressao,8117,81,8
+811770,Moldador de Plastico por Injecao,8117,81,8
+811775,Trefilador de Borracha,8117,81,8
+811805,Operador de Maquina de Produtos Farmaceuticos,8118,81,8
+811810,Drageador (Medicamentos),8118,81,8
+811815,Operador de Maquina de Fabricacao de Cosmeticos,8118,81,8
+811820,"Operador de Maquina de Fabricacao de Produtos de Higiene e Limpeza (Sabao, Sabonete, Detergente, Absorvente, Fraldas Cotonetes e Outros)",8118,81,8
+812105,Pirotecnico,8121,81,8
+812110,Trabalhador da Fabricacao de Municao e Explosivos,8121,81,8
+813105,Cilindrista (Petroquimica e Afins),8131,81,8
+813110,"Operador de Calandra (Quimica, Petroquimica e Afins)",8131,81,8
+813115,"Operador de Extrusora (Quimica, Petroquimica e Afins)",8131,81,8
+813120,"Operador de Processo (Quimica, Petroquimica e Afins)",8131,81,8
+813125,"Operador de Producao (Quimica, Petroquimica e Afins)",8131,81,8
+813130,"Tecnico de Operacao (Quimica, Petroquimica e Afins)",8131,81,8
+818105,Assistente de Laboratorio Industrial,8181,81,8
+818110,Auxiliar de Laboratorio de Analises Fisico-Quimicas,8181,81,8
+820105,Mestre de Siderurgia,8201,82,8
+820110,Mestre de Aciaria,8201,82,8
+820115,Mestre de Alto-Forno,8201,82,8
+820120,Mestre de Forno Eletrico,8201,82,8
+820125,Mestre de Laminacao,8201,82,8
+820205,"Supervisor de Fabricacao de Produtos Ceramicos, Porcelanatos e Afins",8202,82,8
+820210,Supervisor de Fabricacao de Produtos de Vidro,8202,82,8
+821105,Operador de Centro de Controle,8211,82,8
+821110,Operador de Maquina de Sinterizar,8211,82,8
+821205,Forneiro e Operador (Alto-Forno),8212,82,8
+821210,Forneiro e Operador (Conversor a Oxigenio),8212,82,8
+821215,Forneiro e Operador (Forno Eletrico),8212,82,8
+821220,Forneiro e Operador (Refino de Metais Nao-Ferrosos),8212,82,8
+821225,Forneiro e Operador de Forno de Reducao Direta,8212,82,8
+821230,Operador de Aciaria (Basculamento de Convertedor),8212,82,8
+821235,Operador de Aciaria (Dessulfuracao de Gusa),8212,82,8
+821240,Operador de Aciaria (Recebimento de Gusa),8212,82,8
+821245,Operador de Area de Corrida,8212,82,8
+821250,Operador de Desgaseificacao,8212,82,8
+821255,Soprador de Convertedor,8212,82,8
+821305,Operador de Laminador,8213,82,8
+821310,Operador de Laminador de Barras a Frio,8213,82,8
+821315,Operador de Laminador de Barras a Quente,8213,82,8
+821320,Operador de Laminador de Metais Nao-Ferrosos,8213,82,8
+821325,Operador de Laminador de Tubos,8213,82,8
+821330,Operador de Montagem de Cilindros e Mancais,8213,82,8
+821335,Recuperador de Guias e Cilindros,8213,82,8
+821405,Encarregado de Acabamento de Chapas e Metais  (Tempera),8214,82,8
+821410,Escarfador,8214,82,8
+821415,Marcador de Produtos (Siderurgico e Metalurgico),8214,82,8
+821420,"Operador de Bobinadeira de Tiras a Quente, no Acabamento de Chapas e Metais",8214,82,8
+821425,Operador de Cabine de Laminacao (Fio-Maquina),8214,82,8
+821430,Operador de Escoria e Sucata,8214,82,8
+821435,Operador de Jato Abrasivo,8214,82,8
+821440,"Operador de Tesoura Mecanica e Maquina de Corte, no Acabamento de Chapas e Metais",8214,82,8
+821445,Preparador de Sucata e Aparas,8214,82,8
+821450,Rebarbador de Metal,8214,82,8
+822105,Forneiro de Cubilo,8221,82,8
+822110,Forneiro de Forno-Poco,8221,82,8
+822115,Forneiro de Fundicao (Forno de Reducao),8221,82,8
+822120,Forneiro de Reaquecimento e Tratamento Termico na Metalurgia,8221,82,8
+822125,Forneiro de Reverbero,8221,82,8
+823105,Preparador de Massa (Fabricacao de Abrasivos),8231,82,8
+823110,Preparador de Massa (Fabricacao de Vidro),8231,82,8
+823115,Preparador de Massa de Argila,8231,82,8
+823120,Preparador de Barbotina,8231,82,8
+823125,Preparador de Esmaltes (Ceramica),8231,82,8
+823130,Preparador de Aditivos,8231,82,8
+823135,Operador de Atomizador,8231,82,8
+823210,Extrusor de Fios ou Fibras de Vidro,8232,82,8
+823215,Forneiro na Fundicao de Vidro,8232,82,8
+823220,Forneiro no Recozimento de Vidro,8232,82,8
+823230,"Moldador de Abrasivos na Fabricacao de Ceramica, Vidro e Porcelana",8232,82,8
+823235,Operador de Banho Metalico de Vidro por Flutuacao,8232,82,8
+823240,Operador de Maquina de Soprar Vidro,8232,82,8
+823245,Operador de Maquina Extrusora de Varetas e Tubos de Vidro,8232,82,8
+823250,Operador de Prensa de Moldar Vidro,8232,82,8
+823255,Temperador de Vidro,8232,82,8
+823265,Trabalhador na Fabricacao de Produtos Abrasivos,8232,82,8
+823305,Classificador e Empilhador de Tijolos Refratarios,8233,82,8
+823315,Forneiro (Materiais de Construcao),8233,82,8
+823320,Trabalhador da Elaboracao de Pre-Fabricados (Cimento Amianto),8233,82,8
+823325,Trabalhador da Elaboracao de Pre-Fabricados (Concreto Armado),8233,82,8
+823330,Trabalhador da Fabricacao de Pedras Artificiais,8233,82,8
+828105,Oleiro (Fabricacao de Telhas),8281,82,8
+828110,Oleiro (Fabricacao de Tijolos),8281,82,8
+830105,"Mestre (Industria de Celulose, Papel e Papelao)",8301,83,8
+831105,Cilindreiro na Preparacao de Pasta para Fabricacao de Papel,8311,83,8
+831110,Operador de Branqueador de Pasta para Fabricacao de Papel,8311,83,8
+831115,Operador de Digestor de Pasta para Fabricacao de Papel,8311,83,8
+831120,Operador de Lavagem e Depuracao de Pasta para Fabricacao de Papel,8311,83,8
+831125,Operador de Maquina de Secar Celulose,8311,83,8
+832105,Calandrista de Papel,8321,83,8
+832110,Operador de Cortadeira de Papel,8321,83,8
+832115,Operador de Maquina de Fabricar Papel  (Fase Umida),8321,83,8
+832120,Operador de Maquina de Fabricar Papel (Fase Seca),8321,83,8
+832125,Operador de Maquina de Fabricar Papel e Papelao,8321,83,8
+832135,Operador de Rebobinadeira na Fabricacao de Papel e Papelao,8321,83,8
+833105,"Cartonageiro, a Maquina",8331,83,8
+833110,"Confeccionador de Bolsas, Sacos e Sacolas e Papel, a Maquina",8331,83,8
+833115,"Confeccionador de Sacos de Celofane, a Maquina",8331,83,8
+833120,Operador de Maquina de Cortar e Dobrar Papelao,8331,83,8
+833125,Operador de Prensa de Embutir Papelao,8331,83,8
+833205,"Cartonageiro, a Mao (Caixas de Papelao)",8332,83,8
+840105,Supervisor de Producao da Industria Alimenticia,8401,84,8
+840110,Supervisor da Industria de Bebidas,8401,84,8
+840115,Supervisor da Industria de Fumo,8401,84,8
+840120,Chefe de Confeitaria,8401,84,8
+841105,Moleiro de Cereais (Exceto Arroz),8411,84,8
+841110,Moleiro de Especiarias,8411,84,8
+841115,Operador de Processo de Moagem,8411,84,8
+841205,Moedor de Sal,8412,84,8
+841210,Refinador de Sal,8412,84,8
+841305,Operador de Cristalizacao na Refinacao de Acucar,8413,84,8
+841310,Operador de Equipamentos de Refinacao de Acucar (Processo Continuo),8413,84,8
+841315,Operador de Moenda na Fabricacao de Acucar,8413,84,8
+841320,Operador de Tratamento de Calda na Refinacao de Acucar,8413,84,8
+841408,Cozinhador (Conservacao de Alimentos),8414,84,8
+841416,Cozinhador de Carnes,8414,84,8
+841420,Cozinhador de Frutas e Legumes,8414,84,8
+841428,Cozinhador de Pescado,8414,84,8
+841432,Desidratador de Alimentos,8414,84,8
+841440,Esterilizador de Alimentos,8414,84,8
+841444,Hidrogenador de Oleos e Gorduras,8414,84,8
+841448,Lagareiro,8414,84,8
+841456,Operador de Camaras Frias,8414,84,8
+841460,Operador de Preparacao de Graos Vegetais (Oleos e Gorduras),8414,84,8
+841464,Prensador de Frutas (Exceto Oleaginosas),8414,84,8
+841468,Preparador de Racoes,8414,84,8
+841472,Refinador de Oleo e Gordura,8414,84,8
+841476,Trabalhador de Fabricacao de Margarina,8414,84,8
+841484,Trabalhador de Preparacao de Pescados (Limpeza),8414,84,8
+841505,Trabalhador de Tratamento do Leite e Fabricacao de Laticinios e Afins,8415,84,8
+841605,Misturador de Cafe,8416,84,8
+841610,Torrador de Cafe,8416,84,8
+841615,Moedor de Cafe,8416,84,8
+841620,Operador de Extracao de Cafe Soluvel,8416,84,8
+841625,Torrador de Cacau,8416,84,8
+841630,Misturador de Cha ou Mate,8416,84,8
+841705,Alambiqueiro,8417,84,8
+841710,Filtrador de Cerveja,8417,84,8
+841715,Fermentador,8417,84,8
+841720,Trabalhador de Fabricacao de Vinhos,8417,84,8
+841725,Malteiro (Germinacao),8417,84,8
+841730,Cozinhador de Malte,8417,84,8
+841735,Dessecador de Malte,8417,84,8
+841740,Vinagreiro,8417,84,8
+841745,Xaropeiro,8417,84,8
+841805,"Operador de Forno (Fabricacao de Paes, Biscoitos e Similares)",8418,84,8
+841810,"Operador de Maquinas de Fabricacao de Doces, Salgados e Massas Alimenticias",8418,84,8
+841815,Operador de Maquinas de Fabricacao de Chocolates e Achocolatados,8418,84,8
+842105,Preparador de Melado e Essencia de Fumo,8421,84,8
+842110,Processador de Fumo,8421,84,8
+842115,Classificador de Fumo,8421,84,8
+842120,Auxiliar de Processamento de Fumo,8421,84,8
+842125,Operador de Máquina (Fabricação de Cigarros),8421,84,8
+842135,Operador de Máquina de Preparação de Matéria Prima para Produção de Cigarros,8421,84,8
+842205,Preparador de Fumo na Fabricacao de Charutos,8422,84,8
+842210,Operador de Maquina de Fabricar Charutos e Cigarrilhas,8422,84,8
+842215,Classificador de Charutos,8422,84,8
+842220,Cortador de Charutos,8422,84,8
+842225,Celofanista na Fabricacao de Charutos,8422,84,8
+842230,Charuteiro a Mao,8422,84,8
+842235,Degustador de Charutos,8422,84,8
+842305,Operador de Maquina de Fabricar Cigarros,8423,84,8
+848105,Defumador de Carnes e Pescados,8481,84,8
+848110,Salgador de Alimentos,8481,84,8
+848115,"Salsicheiro (Fabricacao de Linguica, Salsicha e Produtos Similares)",8481,84,8
+848205,Pasteurizador,8482,84,8
+848210,Queijeiro na Fabricacao de Laticinio,8482,84,8
+848215,Manteigueiro na Fabricacao de Laticinio,8482,84,8
+848305,Padeiro,8483,84,8
+848310,Confeiteiro,8483,84,8
+848315,Masseiro (Massas Alimenticias),8483,84,8
+848325,Trabalhador de Fabricacao de Sorvete,8483,84,8
+848405,Degustador de Cafe,8484,84,8
+848410,Degustador de Cha,8484,84,8
+848415,Degustador de Derivados de Cacau,8484,84,8
+848420,Degustador de Vinhos ou Licores,8484,84,8
+848425,Classificador de Grãos,8484,84,8
+848505,Abatedor,8485,84,8
+848510,Acougueiro,8485,84,8
+848515,Desossador,8485,84,8
+848520,Magarefe,8485,84,8
+848525,Retalhador de Carne,8485,84,8
+848605,Trabalhador do Beneficiamento de Fumo,8486,84,8
+860105,Supervisor de Manutencao Eletromecanica (Utilidades),8601,86,8
+860110,"Supervisor de Operacao de Fluidos (Distribuicao, Captacao, Tratamento de Agua, Gases, Vapor)",8601,86,8
+860115,"Supervisor de Operacao Eletrica (Geracao, Transmissao e Distribuicao de Energia Eletrica)",8601,86,8
+861105,Operador de Central Hidreletrica,8611,86,8
+861110,Operador de Quadro de Distribuicao de Energia Eletrica,8611,86,8
+861115,Operador de Central Termoeletrica,8611,86,8
+861120,Operador de Reator Nuclear,8611,86,8
+861205,Operador de Subestacao,8612,86,8
+862105,Foguista (Locomotivas a Vapor),8621,86,8
+862110,Maquinista de Embarcacoes,8621,86,8
+862115,Operador de Bateria de Gas de Hulha,8621,86,8
+862120,Operador de Caldeira,8621,86,8
+862130,Operador de Compressor de Ar,8621,86,8
+862140,Operador de Estacao de Bombeamento,8621,86,8
+862150,"Operador de Maquinas Fixas, em Geral",8621,86,8
+862155,"Operador de Utilidade (Producao e Distribuicao de Vapor, Gas, Oleo, Combustivel, Energia, Oxigenio)",8621,86,8
+862160,Operador de Abastecimento de Combustivel de Aeronave,8621,86,8
+862205,"Operador de Estacao de Captacao, Tratamento e Distribuicao de Agua",8622,86,8
+862305,Operador de Estacao de Tratamento de Agua e Efluentes,8623,86,8
+862310,"Operador de Forno de Incineracao no Tratamento de Agua, Efluentes e Residuos Industriais",8623,86,8
+862405,"Operador de Instalacao de Extracao, Processamento, Envasamento e Distribuicao de Gases",8624,86,8
+862505,Operador de Instalacao de Refrigeracao,8625,86,8
+862510,Operador de Refrigeracao com Amonia,8625,86,8
+862515,Operador de Instalacao de Ar-Condicionado,8625,86,8
+910105,Encarregado de Manutencao Mecanica de Sistemas Operacionais,9101,91,9
+910110,"Supervisor de Manutencao de Aparelhos Termicos, de Climatizacao e de Refrigeracao",9101,91,9
+910115,"Supervisor de Manutencao de Bombas, Motores, Compressores e Equipamentos de Transmissao",9101,91,9
+910120,Supervisor de Manutencao de Maquinas Graficas,9101,91,9
+910125,Supervisor de Manutencao de Maquinas Industriais Texteis,9101,91,9
+910130,Supervisor de Manutencao de Maquinas Operatrizes e de Usinagem,9101,91,9
+910205,Supervisor da Manutencao e Reparacao de Veiculos Leves,9102,91,9
+910210,Supervisor da Manutencao e Reparacao de Veiculos Pesados,9102,91,9
+910905,Supervisor de Reparos Linhas Ferreas,9109,91,9
+910910,Supervisor de Manutencao de Vias Ferreas,9109,91,9
+911105,Mecanico de Manutencao de Bomba Injetora (Exceto de Veiculos Automotores),9111,91,9
+911110,Mecanico de Manutencao de Bombas,9111,91,9
+911115,Mecanico de Manutencao de Compressores de Ar,9111,91,9
+911120,Mecanico de Manutencao de Motores Diesel (Exceto de Veiculos Automotores),9111,91,9
+911125,Mecanico de Manutencao de Redutores,9111,91,9
+911130,Mecanico de Manutencao de Turbinas (Exceto de Aeronaves),9111,91,9
+911135,Mecanico de Manutencao de Turbocompressores,9111,91,9
+911205,Mecanico de Manutencao e Instalacao de Aparelhos de Climatizacao e  Refrigeracao,9112,91,9
+911305,"Mecanico de Manutencao de Maquinas, em Geral",9113,91,9
+911310,Mecanico de Manutencao de Maquinas Graficas,9113,91,9
+911315,Mecanico de Manutencao de Maquinas Operatrizes (Lavra de Madeira),9113,91,9
+911320,Mecanico de Manutencao de Maquinas Texteis,9113,91,9
+911325,Mecanico de Manutencao de Maquinas-Ferramentas (Usinagem de Metais),9113,91,9
+913105,Mecanico de Manutencao de Aparelhos de Levantamento,9131,91,9
+913110,Mecanico de Manutencao de Equipamento de Mineracao,9131,91,9
+913115,Mecanico de Manutencao de Maquinas Agricolas,9131,91,9
+913120,Mecanico de Manutencao de Maquinas de Construcao e Terraplenagem,9131,91,9
+914105,"Mecanico de Manutencao de Aeronaves, em Geral",9141,91,9
+914110,Mecanico de Manutencao de Sistema Hidraulico de Aeronaves (Servicos de Pista e Hangar),9141,91,9
+914205,Mecanico de Manutencao de Motores e Equipamentos Navais,9142,91,9
+914305,Mecanico de Manutencao de Veiculos Ferroviarios,9143,91,9
+914405,"Mecanico de Manutencao de Automoveis, Motocicletas e Veiculos Similares",9144,91,9
+914410,Mecanico de Manutencao de Empilhadeiras e Outros Veiculos de Cargas Leves,9144,91,9
+914415,Mecanico de Manutencao de Motocicletas,9144,91,9
+914420,Mecanico de Manutencao de Tratores,9144,91,9
+914425,Mecanico de Veiculos Automotores a Diesel (Exceto Tratores),9144,91,9
+915105,Tecnico em Manutencao de Instrumentos de Medicao e Precisao,9151,91,9
+915110,Tecnico em Manutencao de Hidrometros,9151,91,9
+915115,Tecnico em Manutencao de Balancas,9151,91,9
+915205,Restaurador de Instrumentos Musicais (Exceto Cordas Arcadas),9152,91,9
+915210,Reparador de Instrumentos Musicais,9152,91,9
+915215,Luthier (Restauracao de Cordas Arcadas),9152,91,9
+915305,Tecnico em Manutencao de Equipamentos e Instrumentos Medico-Hospitalares,9153,91,9
+915405,Reparador de Equipamentos Fotograficos,9154,91,9
+919105,Lubrificador Industrial,9191,91,9
+919110,Lubrificador de Veiculos Automotores (Exceto Embarcacoes),9191,91,9
+919115,Lubrificador de Embarcacoes,9191,91,9
+919205,"Mecanico de Manutencao de Maquinas Cortadoras de Grama, Rocadeiras, Motosserras e Similares",9192,91,9
+919305,Mecanico de Manutencao de Aparelhos Esportivos e de Ginastica,9193,91,9
+919310,Mecanico de Manutencao de Bicicletas e Veiculos Similares,9193,91,9
+919315,Montador de Bicicletas,9193,91,9
+950105,Supervisor de Manutencao Eletrica de Alta Tensao Industrial,9501,95,9
+950110,"Supervisor de Manutencao Eletromecanica Industrial, Comercial e Predial",9501,95,9
+950205,Encarregado de Manutencao Eletrica de Veiculos,9502,95,9
+950305,Supervisor de Manutencao Eletromecanica,9503,95,9
+951105,Eletricista de Manutencao Eletroeletronica,9511,95,9
+951305,Instalador de Sistemas Eletroeletronicos de Seguranca,9513,95,9
+951310,Mantenedor de Sistemas Eletroeletronicos de Seguranca,9513,95,9
+951315,Monitor de Sistemas Eletronicos de Seguranca Interno,9513,95,9
+951320,Monitor de Sistemas Eletronicos de Seguranca Externo,9513,95,9
+953105,Eletricista de Instalacoes (Aeronaves),9531,95,9
+953110,Eletricista de Instalacoes (Embarcacoes),9531,95,9
+953115,"Eletricista de Instalacoes (Veiculos Automotores e Maquinas Operatrizes, Exceto Aeronaves e Embarcacoes)",9531,95,9
+954105,Eletromecanico de Manutencao de Elevadores,9541,95,9
+954110,Eletromecanico de Manutencao de Escadas Rolantes,9541,95,9
+954115,Eletromecanico de Manutencao de Portas Automaticas,9541,95,9
+954120,Mecanico de Manutencao de Instalacoes Mecanicas de Edificios,9541,95,9
+954125,Operador Eletromecanico,9541,95,9
+954205,Reparador de Aparelhos Eletrodomesticos (Exceto Imagem e Som),9542,95,9
+954210,"Reparador de Radio, Tv e Som",9542,95,9
+954305,Reparador de Equipamentos de Escritorio,9543,95,9
+991105,Conservador de Via Permanente (Trilhos),9911,99,9
+991110,Inspetor de Via Permanente (Trilhos),9911,99,9
+991115,Operador de Maquinas Especiais em Conservacao de Via Permanente (Trilhos),9911,99,9
+991120,Soldador Aluminotermico em Conservacao de Trilhos,9911,99,9
+991205,Mantenedor de Equipamentos de Parques de Diversoes e Similares,9912,99,9
+991305,Funileiro de Veiculos (Reparacao),9913,99,9
+991310,Montador de Veiculos (Reparacao),9913,99,9
+991315,Pintor de Veiculos (Reparacao),9913,99,9
+991405,Trabalhador da Manutencao de Edificacoes (Desativado em 01/2009),9914,99,9
+991410,Conservador de Fachadas (Desativado em 01/2009),9914,99,9
+991415,Limpador de Fachadas (Desativado em 01/2009),9914,99,9
+991416,Faxineiro,9914,99,9
+991417,Limpador de Vidros,9914,99,9
+992105,Alinhador de Pneus,9921,99,9
+992110,Balanceador,9921,99,9
+992115,Borracheiro,9921,99,9
+992120,Lavador de Pecas,9921,99,9
+992205,Encarregado Geral de Operacoes de Conservacao de Vias Permanentes (Exceto Trilhos),9922,99,9
+992210,Encarregado de Equipe de Conservacao de Vias Permanentes (Exceto Trilhos),9922,99,9
+992215,Operador de Ceifadeira na Conservacao de Vias Permanentes,9922,99,9
+992220,Pedreiro de Conservacao de Vias Permanentes (Exceto Trilhos),9922,99,9
+992225,Auxiliar Geral de Conservacao de Vias Permanentes (Exceto Trilhos),9922,99,9
+999999,Não Identificado,9999,99,9
