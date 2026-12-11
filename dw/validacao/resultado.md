@@ -1,6 +1,6 @@
 # Validação do Data Warehouse
 
-Gerado por `etl/load.py` em 10/12/2026 22:08.
+Gerado por `etl/load.py` em 10/12/2026 22:34.
 
 
 ## Linhas por tabela (contagem exata; deve bater com o Parquet)
@@ -20,10 +20,10 @@ Gerado por `etl/load.py` em 10/12/2026 22:08.
 | fato_vinc_ocupacao | 158.656 |
 | fato_vinc_perfil | 1.229.990 |
 | fato_mov_perfil | 4.291.011 |
-| fato_mov_setor | 6.730.414 |
-| fato_mov_territorio | 14.800.622 |
-| fato_vinc_territorio | 8.352.542 |
 | fato_mov_ocupacao | 5.831.107 |
+| fato_mov_setor | 6.730.414 |
+| fato_vinc_territorio | 8.352.542 |
+| fato_mov_territorio | 14.800.622 |
 
 ## Todos os anos de 2015 a 2024 presentes em cada fonte
 
